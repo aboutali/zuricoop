@@ -113,7 +113,11 @@ def probe(fetcher: Fetcher, orgs: list[Org], only: set[str] | None = None) -> li
     for org in orgs:
         if only and org.id not in only:
             continue
-        rows.append(probe_org(fetcher, org))
+        try:
+            rows.append(probe_org(fetcher, org))
+        except Exception as exc:  # noqa: BLE001 - one broken page must not stop the report
+            rows.append({"id": org.id, "name": org.name, "municipality": org.municipality,
+                         "status": "crash", "error": f"{type(exc).__name__}: {exc}"[:200]})
     return rows
 
 

@@ -287,7 +287,10 @@ def discover(fetcher: Fetcher, known: list[Org], limit: int | None = None,
     log.info("%d new candidate websites", len(candidates))
     entries = []
     for cand in candidates[:limit]:
-        entries.append(inspect_site(fetcher, cand))
+        try:
+            entries.append(inspect_site(fetcher, cand))
+        except Exception as exc:  # noqa: BLE001 - one broken site must not stop discovery
+            log.warning("inspect %s: %s", cand.website, exc)
     entries.sort(key=lambda e: (-e["confidence"], e["id"]))
     seen: set[str] = {o.id for o in known}
     for entry in entries:  # make ids unique

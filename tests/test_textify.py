@@ -37,3 +37,14 @@ def test_json_to_text(fixtures):
     assert "CONTENT: Beschreibung" in text
     assert "---" in text
     assert "Zweite" in text
+
+
+def test_noise_class_on_root_elements_keeps_page():
+    from zuricoop.textify import html_to_text
+
+    html = ('<html class="cookie-consent-on"><body class="has-cookie-banner">'
+            '<main class="cookie-wrapper"><p>3.5 Zimmer frei</p></main>'
+            '<div class="cookie-banner">Akzeptieren</div></body></html>')
+    text = html_to_text(html, "https://example.org/")
+    assert "3.5 Zimmer frei" in text
+    assert "Akzeptieren" not in text

@@ -38,6 +38,8 @@ def html_to_text(html: str, base_url: str, keep_links: bool = True) -> str:
         for node in tree.css(tag):
             node.decompose()
     for node in tree.css("[id],[class]"):
+        if node.tag in ("html", "body", "main"):
+            continue  # sites put "cookie-consent" classes on these; dropping them would empty the page
         marker = f"{node.attributes.get('id') or ''} {node.attributes.get('class') or ''}"
         if any(p.search(marker) for p in NOISE_PATTERNS):
             node.decompose()
