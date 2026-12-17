@@ -40,7 +40,8 @@ the LINKS section or the text. Never invent URLs.
 Mindestbelegung, Anteilscheine, Besichtigung, Kinder, Alter).
 
 Also return new-build or first-letting projects (Neubau, Erstvermietung, Ersatzneubau) that \
-are announced but not yet open as individual flats, with expected letting start and move-in.
+are announced but not yet open as individual flats, with expected letting start and move-in. \
+Write these dates as YYYY-MM-DD, YYYY-MM or YYYY-Qn (e.g. 2027-Q3); keep the original wording in notes.
 
 page_kind: "vacancies" when at least one offer is listed; "no_vacancies" when the page is a \
 vacancy page that currently lists nothing (e.g. "keine freien Wohnungen"); "irrelevant" when \

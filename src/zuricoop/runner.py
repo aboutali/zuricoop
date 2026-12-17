@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import logging
+import re
 from dataclasses import dataclass, field
 from datetime import UTC, date, datetime, timedelta
 
@@ -22,6 +23,22 @@ log = logging.getLogger(__name__)
 
 Lane = str  # "hot" | "normal" | "daily" | "all"
 NEWSLETTER_DAYS = 14
+# Remind before a new build's letting window opens: label -> days ahead.
+PROJECT_REMINDERS = {"90d": 90, "7d": 7}
+
+
+def parse_letting_date(value: str | None) -> date | None:
+    """Earliest day of a letting date given as YYYY-MM-DD, YYYY-MM or YYYY-Qn."""
+    if not value:
+        return None
+    try:
+        if m := re.match(r"\s*(\d{4})-(\d{2})(?:-(\d{2}))?", value):
+            return date(int(m[1]), int(m[2]), int(m[3] or 1))
+        if m := re.match(r"\s*(\d{4})-Q([1-4])", value, re.I):
+            return date(int(m[1]), 3 * int(m[2]) - 2, 1)
+    except ValueError:
+        return None
+    return None
 
 
 @dataclass
@@ -94,6 +111,8 @@ class Runner:
                 report.checked += 1
                 self._run_source(org, kind, url, report)
         self._sweep_stale(orgs, report)
+        if lane in ("daily", "all"):
+            self.remind_projects(orgs, report)
         if self.extractor:
             report.llm_calls = self.extractor.calls
         return report
@@ -257,6 +276,25 @@ class Runner:
             if (mark_gone and project.source_key == key and project.status_flag == "open"
                     and project.id not in seen_projects):
                 project.status_flag = "gone"
+
+    def remind_projects(self, orgs: list[Org], report: RunReport, today: date | None = None) -> None:
+        today = today or date.today()
+        by_id = {o.id: o for o in orgs}
+        for project in self.store.projects.values():
+            org = by_id.get(project.org_id)
+            start = parse_letting_date(project.letting_start)
+            if org is None or start is None or project.status_flag != "open":
+                continue
+            days = (start - today).days
+            due = [label for label, ahead in PROJECT_REMINDERS.items()
+                   if label not in project.reminders_sent and days <= ahead]
+            if not due:
+                continue
+            project.reminders_sent.extend(due)
+            if days >= 0:  # an open window was already covered by the project alert
+                report.alerts.append(Alert(
+                    "project", org, f"{org.name}: {project.name} letting opens in {days} days "
+                    f"({project.letting_start})", project.source_url, project=project))
 
     def _evaluate(self, org: Org, listing: Listing) -> Listing:
         ok, reasons = check(listing, org, self.profile)

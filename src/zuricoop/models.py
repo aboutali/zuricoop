@@ -138,6 +138,7 @@ class Project(BaseModel):
     first_seen: str = Field(default_factory=now_iso)
     last_seen: str = Field(default_factory=now_iso)
     status_flag: Literal["open", "gone"] = "open"
+    reminders_sent: list[str] = Field(default_factory=list)  # e.g. ["90d", "7d"]
 
     @staticmethod
     def make_id(org_id: str, name: str) -> str:

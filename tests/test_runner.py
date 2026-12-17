@@ -171,3 +171,52 @@ def test_llm_min_interval_defers(settings, tmp_path, hot, minutes):
     fetcher.html = "<main>changed</main>"
     runner.run([org], "all")
     assert extractor.calls == 1  # second call deferred
+
+
+@pytest.mark.parametrize("value,expected", [
+    ("2027-09", "2027-09-01"), ("2027-09-15", "2027-09-15"), ("2027-Q3", "2027-07-01"),
+    ("Herbst 2027", None), ("2027-13", None), (None, None),
+])
+def test_parse_letting_date(value, expected):
+    from zuricoop.runner import parse_letting_date
+
+    result = parse_letting_date(value)
+    assert (result.isoformat() if result else None) == expected
+
+
+def test_project_reminders_fire_once_per_threshold(settings, tmp_path, org):
+    from datetime import date
+
+    from zuricoop.models import Project
+    from zuricoop.runner import RunReport
+
+    runner, store = make(settings, tmp_path, FakeFetcher(), None)
+    project = Project(id="p1", org_id=org.id, org_name=org.name, name="Neubau Test",
+                      letting_start="2027-09-01", source_url="https://example.org/projekte")
+    store.projects["p1"] = project
+
+    def alerts(today):
+        report = RunReport()
+        runner.remind_projects([org], report, today=today)
+        return [a.text for a in report.alerts]
+
+    assert alerts(date(2027, 5, 1)) == []                      # 123 days ahead
+    assert len(alerts(date(2027, 6, 10))) == 1                 # 83 days: 90-day reminder
+    assert alerts(date(2027, 6, 11)) == []                     # sent already
+    assert "in 5 days" in alerts(date(2027, 8, 27))[0]         # 7-day reminder
+    assert alerts(date(2027, 8, 28)) == []
+    assert project.reminders_sent == ["90d", "7d"]
+
+
+def test_late_project_gets_one_reminder(settings, tmp_path, org):
+    from datetime import date
+
+    from zuricoop.models import Project
+    from zuricoop.runner import RunReport
+
+    runner, store = make(settings, tmp_path, FakeFetcher(), None)
+    store.projects["p2"] = Project(id="p2", org_id=org.id, org_name=org.name, name="Spät",
+                                   letting_start="2027-09-01", source_url="https://example.org/p")
+    report = RunReport()
+    runner.remind_projects([org], report, today=date(2027, 8, 30))
+    assert len(report.alerts) == 1

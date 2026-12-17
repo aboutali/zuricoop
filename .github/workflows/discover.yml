@@ -29,10 +29,15 @@ jobs:
       - run: uv sync --frozen --no-dev
       - name: Probe registry URLs
         run: |
-          uv run zuricoop probe --out probe-out > /dev/null
+          uv run zuricoop probe --out probe-out
           cat probe-out/probe.md >> "$GITHUB_STEP_SUMMARY"
+          echo "----- suggestions.yaml"
+          cat probe-out/suggestions.yaml
       - name: Find new organisations
-        run: uv run zuricoop discover --out probe-out/candidates.yaml
+        run: |
+          uv run zuricoop discover --out probe-out/candidates.yaml
+          echo "----- candidates.yaml"
+          cat probe-out/candidates.yaml
       - uses: actions/upload-artifact@v4
         with:
           name: discovery
