@@ -1,8 +1,10 @@
 # Membership shortlist
 
-Generated 2026-12-17. These organisations give members priority or rent to members only.
+Generated 2026-12-17.
+These organisations give members priority or rent to members only.
 Share capital (Anteilscheine) is usually refunded when you leave; the entry fee is not.
-The ranking puts known flats per CHF 1,000 first, then size. '?' means the live check is still open.
+The ranking puts known flats per CHF 1,000 first, then size.
+'?' means the live check is still open.
 
 | Organisation | Municipality | Flats | Share capital | Entry fee | Flats per CHF 1,000 | Waitlist |
 |---|---|---|---|---|---|---|
@@ -28,4 +30,5 @@ The ranking puts known flats per CHF 1,000 first, then size. '?' means the live 
 | [Baugenossenschaft für neuzeitliches Wohnen (bgnzwo)](https://bgnzwo.ch/de/ueber-uns/) | Zürich | ? | ? | ? | ? | unknown |
 | Gemeinde Stäfa (Gemeindewohnungen) | Stäfa | ? | ? | ? | ? | unknown |
 
-Pick the memberships you want; the bot then treats `members_only` flats there as eligible.
+Pick the memberships you want and list their ids under `memberships` in your profile.
+The bot then treats members-only flats there as open.

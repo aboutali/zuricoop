@@ -6,7 +6,6 @@ Run: uv run python scripts/registry_docs.py
 from __future__ import annotations
 
 from datetime import date
-from pathlib import Path
 
 from zuricoop.config import ROOT, load_orgs
 from zuricoop.models import Org
@@ -63,18 +62,22 @@ def memberships(orgs: list[Org]) -> str:
     lines = [
         "# Membership shortlist",
         "",
-        f"Generated {date.today().isoformat()}. These organisations give members priority or rent to members only.",
+        f"Generated {date.today().isoformat()}.",
+        "These organisations give members priority or rent to members only.",
         "Share capital (Anteilscheine) is usually refunded when you leave; the entry fee is not.",
-        "The ranking puts known flats per CHF 1,000 first, then size. '?' means the live check is still open.",
+        "The ranking puts known flats per CHF 1,000 first, then size.",
+        "'?' means the live check is still open.",
         "",
-        "| Organisation | Municipality | Flats | Share capital | Entry fee | Flats per CHF 1,000 | Waitlist |",
+        "| Organisation | Municipality | Flats | Share capital | Entry fee | Flats per CHF 1,000 "
+        "| Waitlist |",
         "|---|---|---|---|---|---|---|",
     ]
     for o in members:
         ratio = flats_per_kchf(o)
         lines.append(f"| {link(o)} | {o.municipality} | {o.flats or '?'} | {chf(o.membership.share_chf)} | "
                      f"{chf(o.membership.fee_chf)} | {f'{ratio:.0f}' if ratio else '?'} | {o.waitlist} |")
-    lines += ["", "Pick the memberships you want; the bot then treats `members_only` flats there as eligible."]
+    lines += ["", "Pick the memberships you want and list their ids under `memberships` in your profile.",
+              "The bot then treats members-only flats there as open."]
     return "\n".join(lines) + "\n"
 
 
