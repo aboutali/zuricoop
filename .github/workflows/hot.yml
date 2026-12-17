@@ -1,0 +1,18 @@
+# Every 10 minutes: high-churn organisations (city, PWG, ABZ, largest coops), newsletters, Telegram buttons.
+name: hot
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+concurrency:
+  group: zuricoop-data
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  hot:
+    uses: ./.github/workflows/lane.yml
+    with:
+      lane: hot
+      poll_telegram: true
+    secrets: inherit

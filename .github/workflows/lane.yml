@@ -1,0 +1,73 @@
+# Reusable job: run one lane, keep state on the "data" branch, optionally publish the dashboard.
+name: lane
+on:
+  workflow_call:
+    inputs:
+      lane:
+        type: string
+        required: true
+      poll_telegram:
+        type: boolean
+        default: false
+      build_site:
+        type: boolean
+        default: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      IMAP_HOST: ${{ secrets.IMAP_HOST }}
+      IMAP_USER: ${{ secrets.IMAP_USER }}
+      IMAP_PASSWORD: ${{ secrets.IMAP_PASSWORD }}
+      ZURICOOP_PROFILE: ${{ secrets.ZURICOOP_PROFILE }}
+      ZURICOOP_PRIVATE_DIR: ${{ github.workspace }}/.private
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --frozen --no-dev
+      - run: scripts/data-branch.sh pull
+      # Button presses (skip / apply) are personal: they stay in the Actions cache, never on the data branch.
+      - uses: actions/cache/restore@v4
+        with:
+          path: .private
+          key: private-${{ github.run_id }}
+          restore-keys: private-
+      - run: mkdir -p .private
+      - if: inputs.poll_telegram
+        run: uv run zuricoop telegram-poll
+      - run: uv run zuricoop run --lane ${{ inputs.lane }}
+      - if: inputs.build_site
+        run: |
+          uv run zuricoop health >> "$GITHUB_STEP_SUMMARY"
+          uv run zuricoop site --out site-build
+      - run: scripts/data-branch.sh push ${{ inputs.lane }}
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .private
+          key: private-${{ github.run_id }}
+      - if: inputs.build_site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site-build
+
+  pages:
+    if: inputs.build_site
+    needs: run
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

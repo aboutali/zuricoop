@@ -1,0 +1,39 @@
+# Weekly or on demand: probe every registry URL and look for organisations missing from the registry.
+# Also runs when a claude/* branch changes the registry, so new entries get a live check.
+name: discover
+on:
+  schedule:
+    - cron: "41 3 * * 1"
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - "registry/**"
+      - "src/zuricoop/discover.py"
+      - "src/zuricoop/probe.py"
+      - ".github/workflows/discover.yml"
+concurrency:
+  group: zuricoop-discover
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --frozen --no-dev
+      - name: Probe registry URLs
+        run: |
+          uv run zuricoop probe --out probe-out > /dev/null
+          cat probe-out/probe.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Find new organisations
+        run: uv run zuricoop discover --out probe-out/candidates.yaml
+      - uses: actions/upload-artifact@v4
+        with:
+          name: discovery
+          path: probe-out

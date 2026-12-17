@@ -1,0 +1,161 @@
+# Agglomeration of Zürich: municipalities, foundations and cooperatives.
+# Seeded 2026-12-17 from web search results. 'verified' stays empty until a live check.
+# Schema: src/zuricoop/models.py (Org). 'sources' lists the evidence URLs.
+
+- id: gesewo
+  name: Gesewo, Genossenschaft für selbstverwaltetes Wohnen
+  type: coop
+  municipality: Winterthur
+  website: https://gesewo.ch
+  waitlist: unknown
+  apply_method: email
+  notes: Self-organised house communities; viewings via vermietung@gesewo.ch; EinViertel (Lokstadt) 71 flats, 10
+    subsidised.
+  sources:
+  - https://stadt.winterthur.ch/stadtratsbeschluesse/beschluesse-des-stadtrats/stadtratssitzung-vom-23-10.2019/stadtratssitzung-vom-23-10.2019/darlehen-zur-forderung-von-gemeinnutzigem-wohn-und.pdf/@@download/file/Darlehen
+    zur Förderung von gemeinnützigem Wohn- und Gewerberaum im Betrag von 4 Millionen Franken an die Genossenschaft
+    für selbstverwaltetes Wohnen, Gesewo, Winterthur.pdf
+  - https://www.ksw.ch/app/uploads/2025/08/personalzimmer-wohnungssuche-websites.pdf
+- id: hgw-winterthur
+  name: HGW Heimstätten-Genossenschaft Winterthur
+  type: coop
+  municipality: Winterthur
+  website: https://www.hgw-wohnen.ch/
+  waitlist: unknown
+  apply_method: unknown
+  notes: Founded 1924; estates Stadtrain, Grabenacker, Schachen. Vacancy page path not confirmed.
+  sources:
+  - https://www.fundraiso.com/de/organisations/hgw-heimstatten-genossenschaft-winterthur
+  - https://www.ksw.ch/app/uploads/2025/08/personalzimmer-wohnungssuche-websites.pdf
+- id: gwg-winterthur
+  name: GWG Gemeinnützige Wohnbaugenossenschaft Winterthur
+  type: coop
+  municipality: Winterthur
+  website: https://gwg.ch
+  waitlist: unknown
+  apply_method: unknown
+  notes: Listed by KSW as a Winterthur rental source; GAIWO founding member. Rules not verified.
+  sources:
+  - https://www.ksw.ch/app/uploads/2025/08/personalzimmer-wohnungssuche-websites.pdf
+  - https://stadt.winterthur.ch/themen/leben-in-winterthur/alter-gesundheit-und-soziales/alter-und-pensionierung/lebensfragen-im-alter/wohnen-im-alter-was-passt-fuer-mich-23-09-2025/referat-selbststaendiges-wohnen-in-einer-gaiwo-siedlung
+- id: stadt-winterthur-immobilien
+  name: Stadt Winterthur Immobilien (städtische Wohnräume)
+  type: municipality
+  municipality: Winterthur
+  waitlist: unknown
+  apply_method: pdf
+  notes: Registration form (PDF) for municipal flats; eligibility/income rules not verified.
+  sources:
+  - https://stadt.winterthur.ch/gemeinde/verwaltung/finanzen/immobilien/ftw-simplelayout-filelistingblock/anmeldeformular-wohnraeume.pdf
+- id: wbg-am-taembrig-uster
+  name: Wohnbaugenossenschaft am Tämbrig AG
+  type: coop
+  municipality: Uster
+  flats: 35
+  waitlist: unknown
+  apply_method: unknown
+  notes: 35 rental flats, Wohnüberbauung am Tämbrig, completed July 2016. Legal form AG; non-profit status unverified.
+  sources:
+  - https://world-architects.com/en/projects/view/wohnuberbauung-am-tambrig
+- id: domum-duebendorf
+  name: DOMUM Wohnbaugenossenschaft
+  type: coop
+  municipality: Dübendorf
+  flats: 49
+  website: https://domum-wbg.ch
+  waitlist: unknown
+  apply_method: email
+  notes: Seat Ueberlandstrasse 109, Dübendorf; Siedlung Tagelswangen 49 flats (flat count is that estate only);
+    contact info@domum-wbg.ch.
+  sources:
+  - https://flatfox.ch/media/ff/2025/09/aobl3ee8dusuw82dnqyw1dyz568yp9qko2cc13bb1m86wqb3nm/factsheet-domum-tagelswangen.pdf
+- id: schaechli-dietikon
+  name: Schächli Baugenossenschaft
+  type: coop
+  municipality: Dietikon
+  website: https://dieschaechli.ch
+  waitlist: unknown
+  apply_method: email
+  notes: New-build 4.5-room flats Asylstrasse 14 advertised on portals; contact info@dieschaechli.ch, 044 741 46
+    84. Domain taken from email address.
+  sources:
+  - https://realadvisor.ch/en/rent/apartment/14-asylstrasse-8953-dietikon-8DNL-DLWA
+  - https://www.homegate.ch/rent/4003246577
+- id: im-michel-schlieren
+  name: Baugenossenschaft IM MICHEL
+  type: coop
+  municipality: Schlieren
+  waitlist: unknown
+  apply_method: unknown
+  notes: Kampstrasse 23 listing; 68 m2 flat rented to 2 persons only (occupancy rule).
+  sources:
+  - https://en.comparis.ch/immobilien/marktplatz/details/show/38415147
+- id: gbl-limmattal
+  name: Gemeinnützige Baugenossenschaft Limmattal (GBL)
+  type: coop
+  municipality: Schlieren
+  waitlist: unknown
+  apply_method: unknown
+  notes: Targets small to medium incomes in a new-build estate; registered seat (Schlieren) from general knowledge,
+    not confirmed in results.
+  sources:
+  - https://www.bluewin.ch/de/news/6500-bewerbungen-in-24-stunden-fuer-neubausiedlung-in-zuerich-albisrieden-li.2331402
+- id: bg-buelach
+  name: Baugenossenschaft Bülach
+  type: coop
+  municipality: Bülach
+  waitlist: unknown
+  apply_method: unknown
+  notes: Owns Gutenbergweg 2 and 4 (city council record 2023); no own site found.
+  sources:
+  - https://www.buelach.ch/fileadmin/files/documents/Stadtrat/2023_Stadtratsbeschluesse/230301_Stadtratsbeschluesse/79_bes_001_Baugenossenschaft_Buelach_Darlehen_Mutationen.pdf
+- id: gemeinde-horgen-wohnungen
+  name: Gemeinde Horgen (municipal flats / cooperative directory)
+  type: municipality
+  municipality: Horgen
+  projects_url: https://www.horgen.ch/leben-in-horgen/leben-wohnen/baugenossenschaften-in-horgen.html/256/print/pdf
+  waitlist: unknown
+  apply_method: unknown
+  notes: Page lists Horgen cooperatives (PDF directory, state 2026-03); use it to expand registry. Own municipal
+    flats page not found.
+  sources:
+  - https://www.horgen.ch/leben-in-horgen/leben-wohnen/baugenossenschaften-in-horgen.html/256/print/pdf
+- id: baugenossenschaft-heubach-horgen
+  name: Baugenossenschaft Heubach
+  type: coop
+  municipality: Horgen
+  waitlist: unknown
+  apply_method: unknown
+  notes: Seen only in company register (seat Horgen); no own site found.
+  sources:
+  - https://onlineinfo.ch/company/baugenossenschaft-heubach---che-100-234-863/pdf
+- id: neue-bg-horgen
+  name: Neue Baugenossenschaft Horgen
+  type: coop
+  municipality: Horgen
+  waitlist: unknown
+  apply_method: unknown
+  notes: Seen only in company register (seat Horgen); no own site found.
+  sources:
+  - https://onlineinfo.ch/firma/neue-baugenossenschaft-horgen---che-100-234-337/pdf
+- id: gemeinde-staefa-wohnungen
+  name: Gemeinde Stäfa (Gemeindewohnungen)
+  type: municipality
+  municipality: Stäfa
+  waitlist: unknown
+  membership:
+    member_priority: true
+  apply_method: unknown
+  notes: 'Letting guidelines (2020): 2+ years domicile in canton ZH, permanent permit (C), Stäfa residents get priority.'
+  sources:
+  - https://www.staefa.ch/public/upload/assets/1553/2_390_0_Vermietungsrichtlinien_20201201.pdf?fp=2
+- id: gemeinde-kuesnacht-wohnungen
+  name: Gemeinde Küsnacht (Mietobjekte)
+  type: municipality
+  municipality: Küsnacht
+  flats: 720
+  waitlist: unknown
+  apply_method: unknown
+  notes: Job ad says about 720 rental objects managed; includes non-flat objects; rules unknown.
+  sources:
+  - https://jobup.ch/en/jobs/detail/1b180d66-2a1e-406e-95e8-95131a01f418

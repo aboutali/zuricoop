@@ -1,0 +1,20 @@
+# Copy to profile.yaml (gitignored) for local runs.
+# On GitHub, paste the same content into the secret ZURICOOP_PROFILE.
+# The public data branch never stores these values or anything derived from them.
+
+household_size: 2          # persons moving in; occupancy rule: rooms <= persons + 1
+children: 0
+age: 34
+city_resident: true        # lives in Stadt Zürich (needed for city, PWG and SEW flats)
+
+# City income ceiling for freitragende flats: income <= 4 x annual gross rent.
+# Income = taxable income + 1/20 of taxable wealth above CHF 100,000.
+taxable_income: 90000      # CHF per year, from the last tax assessment
+taxable_wealth: 50000      # CHF
+
+include_subsidised: false  # true also alerts on subsidised flats
+max_rent_gross: 2400       # CHF per month, gross (incl. Nebenkosten)
+min_rooms: 2
+max_rooms: 3.5
+municipalities: []         # empty = all; e.g. [Zürich, Wallisellen]
+memberships: []            # org ids from registry/*.yaml where you are a member, e.g. [wogeno]
