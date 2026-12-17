@@ -14,6 +14,7 @@ import json
 import logging
 import re
 from dataclasses import dataclass, field
+from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 import yaml
@@ -280,9 +281,16 @@ def collect(fetcher: Fetcher, extra_directories: list[str] | None = None,
     return list(found.values())
 
 
+def load_excluded(registry_dir: Path) -> set[str]:
+    path = registry_dir / "excluded.yaml"
+    if not path.exists():
+        return set()
+    return {str(e["host"]).lower().removeprefix("www.") for e in yaml.safe_load(path.read_text()) or []}
+
+
 def discover(fetcher: Fetcher, known: list[Org], limit: int | None = None,
-             extra_directories: list[str] | None = None) -> list[dict]:
-    known_hosts = {_host(o.website) for o in known if o.website}
+             extra_directories: list[str] | None = None, excluded: set[str] | None = None) -> list[dict]:
+    known_hosts = {_host(u) for o in known for u in (o.website, o.vacancy_url) if u} | (excluded or set())
     candidates = [c for c in collect(fetcher, extra_directories) if _host(c.website) not in known_hosts]
     log.info("%d new candidate websites", len(candidates))
     entries = []

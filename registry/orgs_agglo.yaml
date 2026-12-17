@@ -18,6 +18,7 @@
   - https://www.ksw.ch/app/uploads/2025/08/personalzimmer-wohnungssuche-websites.pdf
   vacancy_url: https://www.gesewo.ch/zu-vermieten.html
   newsletter_url: https://www.gesewo.ch/newsletter-uebersicht.html
+  verified: '2026-12-17'
 - id: hgw-winterthur
   name: HGW Heimstätten-Genossenschaft Winterthur
   type: coop
@@ -30,6 +31,7 @@
   - https://www.fundraiso.com/de/organisations/hgw-heimstatten-genossenschaft-winterthur
   - https://www.ksw.ch/app/uploads/2025/08/personalzimmer-wohnungssuche-websites.pdf
   vacancy_url: https://www.hgw-wohnen.ch/wohnen/freie-objekte
+  verified: '2026-12-17'
 - id: gwg-winterthur
   name: GWG Gemeinnützige Wohnbaugenossenschaft Winterthur
   type: coop
@@ -42,6 +44,7 @@
   - https://www.ksw.ch/app/uploads/2025/08/personalzimmer-wohnungssuche-websites.pdf
   - https://stadt.winterthur.ch/themen/leben-in-winterthur/alter-gesundheit-und-soziales/alter-und-pensionierung/lebensfragen-im-alter/wohnen-im-alter-was-passt-fuer-mich-23-09-2025/referat-selbststaendiges-wohnen-in-einer-gaiwo-siedlung
   vacancy_url: https://gwg.ch/wohnungssuche/
+  verified: '2026-12-17'
 - id: stadt-winterthur-immobilien
   name: Stadt Winterthur Immobilien (städtische Wohnräume)
   type: municipality
@@ -51,6 +54,7 @@
   notes: Registration form (PDF) for municipal flats; eligibility/income rules not verified.
   sources:
   - https://stadt.winterthur.ch/gemeinde/verwaltung/finanzen/immobilien/ftw-simplelayout-filelistingblock/anmeldeformular-wohnraeume.pdf
+  website: https://stadt.winterthur.ch
 - id: wbg-am-taembrig-uster
   name: Wohnbaugenossenschaft am Tämbrig AG
   type: coop
@@ -87,6 +91,7 @@
   - https://realadvisor.ch/en/rent/apartment/14-asylstrasse-8953-dietikon-8DNL-DLWA
   - https://www.homegate.ch/rent/4003246577
   vacancy_url: https://www.dieschaechli.ch/zu_vermieten.58de.html
+  verified: '2026-12-17'
 - id: im-michel-schlieren
   name: Baugenossenschaft IM MICHEL
   type: coop
@@ -96,6 +101,7 @@
   notes: Kampstrasse 23 listing; 68 m2 flat rented to 2 persons only (occupancy rule).
   sources:
   - https://en.comparis.ch/immobilien/marktplatz/details/show/38415147
+  website: https://www.bgim.ch
 - id: gbl-limmattal
   name: Gemeinnützige Baugenossenschaft Limmattal (GBL)
   type: coop
@@ -135,6 +141,7 @@
   notes: Seen only in company register (seat Horgen); no own site found.
   sources:
   - https://onlineinfo.ch/company/baugenossenschaft-heubach---che-100-234-863/pdf
+  website: https://www.bg-heubach.ch
 - id: neue-bg-horgen
   name: Neue Baugenossenschaft Horgen
   type: coop
@@ -144,6 +151,7 @@
   notes: Seen only in company register (seat Horgen); no own site found.
   sources:
   - https://onlineinfo.ch/firma/neue-baugenossenschaft-horgen---che-100-234-337/pdf
+  website: https://www.nbg-horgen.ch
 - id: gemeinde-staefa-wohnungen
   name: Gemeinde Stäfa (Gemeindewohnungen)
   type: municipality

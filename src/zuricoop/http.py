@@ -46,6 +46,8 @@ class Fetcher:
             },
             timeout=timeout,
             follow_redirects=True,
+            # IPv4 only: CI runners lack IPv6, and a dead IPv6 route ends in a connect timeout.
+            transport=httpx.HTTPTransport(local_address="0.0.0.0"),
         )
         self._robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
         self._last_hit: dict[str, float] = {}

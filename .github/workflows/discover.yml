@@ -27,6 +27,13 @@ jobs:
         with:
           enable-cache: true
       - run: uv sync --frozen --no-dev
+      - name: Reachability of the city's vacancy page (IPv4 and IPv6)
+        continue-on-error: true
+        run: |
+          url=https://www.stadt-zuerich.ch/de/lebenslagen/wohnen/freie-wohnungen.html
+          for ip in -4 -6; do
+            curl $ip -sS -o /dev/null -m 40 -A "zuricoop/0.1" -w "curl $ip: %{http_code} in %{time_total}s\n" "$url" || true
+          done
       - name: Probe registry URLs
         run: |
           uv run zuricoop probe --out probe-out

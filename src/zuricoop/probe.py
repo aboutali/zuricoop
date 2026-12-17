@@ -92,6 +92,11 @@ def probe_org(fetcher: Fetcher, org: Org) -> dict:
             row["json_items"] = len(data) if isinstance(data, list) else 1
         except ValueError:
             row["status"] = "invalid json"
+        if row.get("json_items") == 0 and org.website:
+            # An empty feed may mean no flats, or a feed nobody fills: find the HTML page as a fallback.
+            found = inspect_site(fetcher, Candidate(org.name, org.website, org.municipality))
+            if found.get("vacancy_url"):
+                row["html_alternative"] = found["vacancy_url"]
     row["chars"] = len(text)
     row["room_mentions"] = len(ROOMS.findall(text))
     if NO_VACANCY.search(text):
@@ -135,7 +140,7 @@ def render_markdown(rows: list[dict]) -> str:
                 flags.append(key)
         flags += [f"portal:{p}" for p in r.get("portals", [])]
         flags += [f"vendor:{v}" for v in r.get("vendors", [])]
-        url = r.get("final_url") or r.get("vacancy_url") or ""
+        url = r.get("final_url") or r.get("vacancy_url") or r.get("html_alternative") or ""
         err = r.get("error") or r.get("vacancy_error") or ""
         lines.append(f"| {r['id']} | {r['status']} | {r.get('http', '')} | {r.get('chars', '')} | "
                      f"{r.get('room_mentions', '')} | {' '.join(flags)} {err[:80]} | {url} |")

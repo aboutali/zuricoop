@@ -125,12 +125,12 @@ def cmd_site(args: argparse.Namespace) -> int:
 
 
 def cmd_discover(args: argparse.Namespace) -> int:
-    from .discover import discover, dump
+    from .discover import discover, dump, load_excluded
 
     settings = Settings.from_env()
     fetcher = Fetcher(settings.user_agent, min_host_interval=1.0, timeout=20)
     entries = discover(fetcher, load_orgs(settings.registry_dir), limit=args.limit,
-                       extra_directories=args.directory)
+                       extra_directories=args.directory, excluded=load_excluded(settings.registry_dir))
     fetcher.close()
     text = dump(entries)
     if args.out == "-":

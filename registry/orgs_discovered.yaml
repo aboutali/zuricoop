@@ -40,6 +40,7 @@
   notes: currently no vacancies (2026-12-17); links to newhome
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: baugenossenschaft-alpenblick
   name: Baugenossenschaft Alpenblick
   type: coop
@@ -48,11 +49,12 @@
   vacancy_url: https://www.baugenossenschaft-alpenblick.ch/freiewohnungen
   waitlist: unknown
   apply_method: unknown
-  render: false
+  render: true
   hot: false
   notes: currently no vacancies (2026-12-17)
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: bgwohnen
   name: Baugenossenschaft Frohes Wohnen Zürich
   type: coop
@@ -66,6 +68,7 @@
   notes: currently no vacancies (2026-12-17)
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: bg-gisa
   name: Baugenossenschaft GISA
   type: coop
@@ -81,6 +84,7 @@
   notes: links to homegate
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: bgh-heimet
   name: Baugenossenschaft Heimet
   type: coop
@@ -119,6 +123,7 @@
   notes: currently no vacancies (2026-12-17)
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: bgl-zuerich
   name: Baugenossenschaft Letten
   type: coop
@@ -133,6 +138,7 @@
   notes: currently no vacancies (2026-12-17)
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: bsz-schoenau
   name: Baugenossenschaft Schönau Zürich
   type: coop
@@ -141,10 +147,11 @@
   vacancy_url: https://www.bsz-schoenau.ch/vermietung#freie-objekte
   waitlist: unknown
   apply_method: unknown
-  render: false
+  render: true
   hot: false
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: bgsj
   name: Baugenossenschaft St. Jakob
   type: coop
@@ -170,6 +177,7 @@
   hot: false
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: waidmatt
   name: Baugenossenschaft Waidmatt
   type: coop
@@ -219,6 +227,7 @@
   notes: currently no vacancies (2026-12-17)
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: bgkvz
   name: BGKVZ Baugenossenschaft des Kaufmännischen Verbandes Zürich
   type: coop
@@ -257,6 +266,7 @@
   hot: false
   sources:
   - https://www.wbg-zh.ch/verband-page/plattform-wohnungssuche/
+  verified: '2026-12-17'
 - id: eba-zuerich
   name: EBA Zürich
   type: coop
@@ -269,6 +279,7 @@
   hot: false
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: ebg-dreispitz
   name: Eisenbahner Baugenossenschaft Dreispitz
   type: coop
@@ -281,6 +292,7 @@
   hot: false
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: gbinvia
   name: GB Invia
   type: coop
@@ -306,6 +318,7 @@
   notes: 'links to homegate; check: not the same as bgz2 (Baugenossenschaft Zürich 2)?'
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: gbz7
   name: GBZ 7
   type: coop
@@ -342,6 +355,7 @@
   hot: false
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: dasdreieck
   name: Genossenschaft Dreieck
   type: coop
@@ -366,6 +380,7 @@
   hot: false
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: linthescher
   name: Genossenschaft Linth-Escher
   type: coop
@@ -378,6 +393,7 @@
   hot: false
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: zumkorn
   name: Genossenschaft zum Korn
   type: coop
@@ -387,12 +403,13 @@
   waitlist: unknown
   apply_method: unknown
   portal_only_risk: true
-  render: false
+  render: true
   hot: false
   notes: links to flatfox
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Birmensdorf
+  verified: '2026-12-17'
 - id: gesundes-wohnen-mcs
   name: Gesundes Wohnen MCS
   type: coop
@@ -405,6 +422,7 @@
   hot: false
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: gewomag
   name: Gewomag
   type: coop
@@ -423,7 +441,7 @@
   type: coop
   municipality: Zürich
   website: https://www.habitat8000.ch/
-  vacancy_url: https://www.habitat8000.ch/freie-objekte/
+  vacancy_url: null
   projects_url: https://www.habitat8000.ch/projekte/
   waitlist: unknown
   apply_method: unknown
@@ -480,6 +498,7 @@
   hot: false
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: sswz-ethz
   name: SSWZ
   type: coop
@@ -489,8 +508,7 @@
   apply_method: unknown
   render: false
   hot: false
-  notes: 'crawler error: ConnectError for http://www.sswz.ethz.ch/: [Errno -5] No address associated with
-    hostname'
+  notes: 'crawler error: ConnectError for http://www.sswz.ethz.ch/: [Errno -5] No address associated with hostname'
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
 - id: stiftunghadlaub
@@ -505,6 +523,7 @@
   hot: false
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
 - id: st-jakob
   name: Stiftung St. Jakob
   type: foundation
@@ -635,10 +654,11 @@
   vacancy_url: https://heimet.ch/wpcms/freihe_wohnungen/
   waitlist: unknown
   apply_method: unknown
-  render: false
+  render: true
   hot: false
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Adliswil
+  verified: '2026-12-17'
 - id: milchbuck
   name: Die Milchbuck Baugenossenschaft
   type: coop
@@ -652,6 +672,7 @@
   notes: currently no vacancies (2026-12-17)
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Birmensdorf
+  verified: '2026-12-17'
 - id: wohnenplusbuelach
   name: Genossenschaft für Alterswohnungen Bülach (GAB)
   type: coop
@@ -664,6 +685,7 @@
   hot: false
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=B%C3%BClach
+  verified: '2026-12-17'
 - id: bgdb
   name: BGDB
   type: coop
@@ -690,6 +712,7 @@
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Winterthur
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=D%C3%BCbendorf
+  verified: '2026-12-17'
 - id: wohnsinn-horgen
   name: Wohnsinn Horgen
   type: coop
@@ -715,6 +738,7 @@
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Kloten
+  verified: '2026-12-17'
 - id: bgsilu
   name: SILU Genossenschaftswohnungen Kloten
   type: coop
@@ -729,6 +753,7 @@
   notes: links to newhome
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Kloten
+  verified: '2026-12-17'
 - id: wbg-kloten
   name: WBG Kloten
   type: coop
@@ -742,6 +767,7 @@
   hot: false
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Kloten
+  verified: '2026-12-17'
 - id: wbgholberg
   name: Wohnbaugenossenschaft Holberg
   type: coop
@@ -757,6 +783,7 @@
   notes: links to homegate
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Kloten
+  verified: '2026-12-17'
 - id: bgzuerichsee
   name: Baugenossenschaft Zürichsee
   type: coop
@@ -809,6 +836,7 @@
   notes: currently no vacancies (2026-12-17)
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Regensdorf
+  verified: '2026-12-17'
 - id: genossenschaft-gasi
   name: Genossenschaft GASI
   type: coop
@@ -848,6 +876,7 @@
   notes: links to homegate
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Thalwil
+  verified: '2026-12-17'
 - id: gbt-thalwil
   name: GBT Thalwil
   type: coop
@@ -909,6 +938,7 @@
   notes: currently no vacancies (2026-12-17)
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Winterthur
+  verified: '2026-12-17'
 - id: d-i-f
   name: DiF
   type: coop
@@ -935,6 +965,7 @@
   notes: currently no vacancies (2026-12-17)
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Winterthur
+  verified: '2026-12-17'
 - id: gebw
   name: GEBW Winterthur
   type: coop
@@ -968,11 +999,12 @@
   newsletter_url: https://zusammenhalt.ch/medien-newsletter/
   waitlist: unknown
   apply_method: unknown
-  render: false
+  render: true
   hot: false
   notes: currently no vacancies (2026-12-17)
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Winterthur
+  verified: '2026-12-17'
 - id: swowi
   name: SWOWI Studentischer Wohnraum Winterthur und Wädenswil
   type: coop
@@ -1023,6 +1055,7 @@
   notes: currently no vacancies (2026-12-17)
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Winterthur
+  verified: '2026-12-17'
 - id: wbg-etzberg
   name: Wohnbaugenossenschaft WBG-Etzberg
   type: coop
@@ -1049,6 +1082,7 @@
   notes: currently no vacancies (2026-12-17)
   sources:
   - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=W%C3%A4denswil
+  verified: '2026-12-17'
 - id: sunneheim
   name: Siedlungsgenossenschaft Sunneheim
   type: coop
