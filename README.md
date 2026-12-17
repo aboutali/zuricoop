@@ -11,7 +11,7 @@ It reads each organisation's own website and newsletter only; it never queries p
 | Registry | `registry/orgs.yaml` (Stadt Zürich) and `registry/orgs_agglo.yaml` (agglomeration) list each organisation with its vacancy page, project page, waitlist and membership terms. |
 | Fetch | A polite HTTP client fetches each page once per run. It respects robots.txt, waits between requests per host and sends conditional requests. |
 | Detect change | The page's main text gets a hash. An unchanged hash ends the work for that page. |
-| Extract | Claude Haiku turns a changed page into structured listings: rooms, rent, subsidy, deadline, lottery, apply link. Fixed selectors (`html_list`) or JSON feeds (`wp_json`, used for ABZ) skip the model. |
+| Extract | Claude Haiku turns a changed page into structured listings: rooms, rent, subsidy, deadline, lottery, apply link. Fixed selectors (`html_list`) or WordPress JSON feeds (`wp_json`) skip the model. |
 | Rules | `rules.py` drops flats you cannot get: subsidised flats, the occupancy rule, the city's income ceiling, age or children limits, your rent and room limits. |
 | Alert | Telegram sends each eligible new flat with the buttons Open, Apply and Skip. |
 | Store | Public listing data lives as JSON Lines on the `data` branch. The dashboard on GitHub Pages reads it. |
@@ -75,6 +75,18 @@ uv run pytest
 - Set `portal_only_risk: true` when the organisation's page only links to a portal. Such flats can stay invisible.
 - Set `render: true` for pages that need JavaScript. Then install the extra: `uv sync --extra render && uv run playwright install chromium`.
 - Regenerate the overviews with `uv run python scripts/registry_docs.py`.
+
+## Known limits
+
+- **City of Zürich:** `www.stadt-zuerich.ch` drops connections from GitHub's data centres (checked 2026-12-17).
+  The city entry therefore fails on GitHub Actions. Two ways around it:
+  - Register a self-hosted runner on a machine with a home connection, and run the `hot` lane there.
+  - Subscribe the newsletter mailbox to the city's e-mails about free flats and new builds.
+- **Members only:** many cooperatives fill flats internally. `registry/memberships.md` lists where membership helps.
+- **No public channel:** about half of the registry has no vacancy page yet. `zuricoop probe` and the weekly
+  `discover` workflow list them; most publish nothing and fill flats by waitlist.
+- **Portals:** some organisations only link to Flatfox, Homegate or newhome. They carry `portal_only_risk: true`;
+  flats that appear only on a portal stay invisible by design.
 
 ## Privacy
 

@@ -144,12 +144,19 @@ def _links(html: str, base_url: str) -> list[tuple[str, str]]:
     return out
 
 
+# Links that match vacancy words but never lead to a vacancy list.
+BAD_LINK_WORDS = ("reglement", "statuten", "gaeste", "gäste", "gastzimmer", "saal", "schule", "faq",
+                  "parkplatz", "gewerbe", "newsletter-archiv", ".pdf", ".docx")
+
+
 def _best_link(links: list[tuple[str, str]], words: list[str], site_host: str) -> tuple[str | None, int]:
     best, best_score = None, 0
     for label, href in links:
         if _host(href) != site_host:
             continue
         path = urlsplit(href).path.lower()
+        if any(bad in label or bad in path for bad in BAD_LINK_WORDS):
+            continue
         score = 0
         for rank, word in enumerate(words):
             weight = len(words) - rank
@@ -250,7 +257,8 @@ def inspect_site(fetcher: Fetcher, cand: Candidate) -> dict:
                 entry["confidence"] = min(1.0, entry["confidence"] + 0.2)
         except FetchError as exc:
             entry["vacancy_error"] = str(exc)[:200]
-            entry["confidence"] = max(0.0, entry["confidence"] - 0.3)
+            entry["vacancy_url"] = None  # a broken link is no suggestion
+            entry["confidence"] = 0.0
     if vendors:
         entry["vendors"] = vendors
         if "emonitor" in vendors:

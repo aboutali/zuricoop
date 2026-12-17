@@ -18,10 +18,10 @@
     city_residence: true
     income_ceiling_factor: 4
   hot: true
-  notes: GitHub runners timed out on this page on 2026-12-17; watch the health report. E-Vermietung platform plus
-    Tagblatt on Wednesdays; random draw for viewings; Ligi newsletter for new builds (URL not seen); freitragend
-    flats = income ceiling 4x gross annual rent, subsidised flats need low income (track freitragend only); flats
-    count is 2021 figure
+  notes: The city's site drops connections from GitHub runners (checked 2026-12-17 over IPv4; it has no IPv6). Use
+    a self-hosted runner or the city's e-mails for this source. E-Vermietung platform plus Tagblatt on Wednesdays;
+    random draw for viewings; Ligi newsletter for new builds (URL not seen); freitragend flats = income ceiling
+    4x gross annual rent, subsidised flats need low income (track freitragend only); flats count is 2021 figure
   sources:
   - https://www.stadt-zuerich.ch/de/lebenslagen/wohnen/freie-wohnungen.html
   - https://stadt-zuerich.ch/e-vermietung
@@ -128,18 +128,19 @@
   type: coop
   municipality: Zürich
   flats: 4250
-  website: https://www.abz.ch/wohnen/mieten/
-  vacancy_url: https://www.abz.ch/wp-json/wp/v2/wohnung?per_page=100
+  website: https://www.abz.ch
+  vacancy_url: https://www.abz.ch/wohnen/mieten/
   projects_url: https://www.abz.ch/bauten/siedlungen/wiedikon/
   waitlist: none
   membership:
     member_priority: true
   apply_method: online_form
   hot: true
-  adapter: wp_json
-  notes: Own site only, listed min 24h; random draw of 15 applicants for viewing; share capital CHF 3500 (1.5 rooms)
-    to 8500 (6.5 rooms); newsletter for free flats exists (URL not seen); some temporary leases; listings also outside
-    city (Dübendorf etc.) and subsidised flats
+  adapter: page_watch
+  notes: The WordPress feed https://www.abz.ch/wp-json/wp/v2/wohnung returned an empty list on 2026-12-17; the bot
+    watches the HTML page instead. Own site only, listed min 24h; random draw of 15 applicants for viewing; share
+    capital CHF 3500 (1.5 rooms) to 8500 (6.5 rooms); newsletter for free flats exists (URL not seen); some temporary
+    leases; listings also outside city (Dübendorf etc.) and subsidised flats
   sources:
   - https://www.abz.ch/wohnen/mieten/
   - https://www.abz.ch/fragen/
