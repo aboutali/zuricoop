@@ -18,9 +18,10 @@
     city_residence: true
     income_ceiling_factor: 4
   hot: true
-  notes: E-Vermietung platform plus Tagblatt on Wednesdays; random draw for viewings; Ligi newsletter for new builds
-    (URL not seen); freitragend flats = income ceiling 4x gross annual rent, subsidised flats need low income (track
-    freitragend only); flats count is 2021 figure
+  notes: GitHub runners timed out on this page on 2026-12-17; watch the health report. E-Vermietung platform plus
+    Tagblatt on Wednesdays; random draw for viewings; Ligi newsletter for new builds (URL not seen); freitragend
+    flats = income ceiling 4x gross annual rent, subsidised flats need low income (track freitragend only); flats
+    count is 2021 figure
   sources:
   - https://www.stadt-zuerich.ch/de/lebenslagen/wohnen/freie-wohnungen.html
   - https://stadt-zuerich.ch/e-vermietung
@@ -45,6 +46,7 @@
   sources:
   - https://www.pwg.ch/liegenschaften/zu-vermieten
   - https://www.pwg.ch/fileadmin/user_upload/PDF/1_Liegenschaften/Vermietungsreglement_2022.pdf
+  verified: '2026-12-17'
 - id: sew
   name: Stiftung Einfach Wohnen (SEW)
   type: foundation
@@ -66,6 +68,7 @@
   sources:
   - https://einfach-wohnen.ch/vermietung/
   - https://einfach-wohnen.ch/stiftung/
+  verified: '2026-12-17'
 - id: saw
   name: Stiftung Alterswohnungen der Stadt Zürich (SAW)
   type: foundation
@@ -86,6 +89,7 @@
   - https://mieten.wohnenab60.ch/flat
   - https://mieten.wohnenab60.ch/conditions/application-process
   - https://www.stadt-zuerich.ch/de/aktuell/news/2025/bewerbung-saw-hilfe.html
+  verified: '2026-12-17'
 - id: swkf
   name: Stiftung Wohnungen für kinderreiche Familien (SWkF)
   type: foundation
@@ -106,7 +110,7 @@
   type: foundation
   municipality: Zürich
   flats: 500
-  website: https://stiftung-familienwohnungen.ch/
+  website: https://stiftung-familienwohnungen.ch
   projects_url: https://stiftung-familienwohnungen.ch/siedlungen-projekte/
   waitlist: unknown
   membership:
@@ -117,6 +121,7 @@
   sources:
   - https://stiftung-familienwohnungen.ch/
   - https://stiftung-familienwohnungen.ch/vermietung/erstvermietung-siedlung-koch/
+  vacancy_url: https://stiftung-familienwohnungen.ch/vermietung/
 - id: abz
   name: Allgemeine Baugenossenschaft Zürich (ABZ)
   type: coop
@@ -156,6 +161,7 @@
   sources:
   - https://fgzzh.ch/freie-objekte/
   - https://fgzzh.ch/vermietung-bewerbung/
+  verified: '2026-12-17'
 - id: gbl
   name: Gemeinnützige Baugenossenschaft Limmattal (GBL)
   type: coop
@@ -176,6 +182,8 @@
   - https://gbl.ch/freie-objekte.php
   - https://gbl.ch/newsletter.php
   - https://www.gbl.ch/downloads/statuten-reglemente/Vermietungsreglement_GBL_2026.pdf
+  portal_only_risk: true
+  verified: '2026-12-17'
 - id: gbmz
   name: Gemeinnützige Bau- und Mietergenossenschaft Zürich (GBMZ)
   type: coop
@@ -191,6 +199,7 @@
   sources:
   - https://gbmz.ch/vermietungspraxis
   - https://gbmz.ch/faq
+  verified: '2026-12-17'
 - id: bgz-glattal
   name: Baugenossenschaft Glattal Zürich (BGZ)
   type: coop
@@ -206,6 +215,7 @@
   sources:
   - https://www.bg-glattal.ch/vermietung
   - https://www.bg-glattal.ch/mieterservices/fragen-und-antworten
+  verified: '2026-12-17'
 - id: asig
   name: ASIG Wohngenossenschaft (ASIG Wohnen)
   type: coop
@@ -228,12 +238,13 @@
   municipality: Zürich
   flats: 1800
   website: https://bep-zuerich.ch/
-  vacancy_url: https://www.bep-zuerich.ch/vermietung/freie-objekte/
+  vacancy_url: null
   projects_url: https://bep-zuerich.ch/ueber-uns/news/abstimmung-gestaltungsplan-seebahn-hoefe-website-online/
   waitlist: unknown
   apply_method: unknown
   hot: true
-  notes: Page said no free flats at index time; very limited availability; some listings outside city (Winterthur)
+  notes: Old vacancy page returned 404 on 2026-12-17; the probe looks for a new one. Page said no free flats at
+    index time; very limited availability; some listings outside city (Winterthur)
   sources:
   - https://www.bep-zuerich.ch/vermietung/freie-objekte/
   - https://www.bep-zuerich.ch/ueber-uns/
@@ -269,6 +280,8 @@
   sources:
   - https://www.eigengrund.ch/objekte-mieten
   - https://www.eigengrund.ch/cms/upload/Dokumente/Mietunterlagen/Reglemente/Reglement_Vermietung.pdf
+  portal_only_risk: true
+  verified: '2026-12-17'
 - id: maw
   name: Baugenossenschaft mehr als wohnen
   type: coop
@@ -286,19 +299,21 @@
   - https://www.mehralswohnen.ch/angebote/angebote
   - https://www.mehralswohnen.ch/maw/kontakt
   - https://www.mehralswohnen.ch/fileadmin/downloads/Wir_ueber_uns/20190412_mehr_als_wohnen_Vermietungsreglement_aktualisiert.pdf
+  verified: '2026-12-17'
 - id: kalkbreite
   name: Genossenschaft Kalkbreite
   type: coop
   municipality: Zürich
   website: https://www.kalkbreite.net/
-  vacancy_url: https://kalkbreite.net/freie-wohnungen/
+  vacancy_url: null
   waitlist: members_only
   membership:
     member_priority: true
   apply_method: email
   hot: true
-  notes: Only members can apply (membership at time of application); few flats per year; commission shortlists 3-5,
-    lottery if undecided; WG rooms need no membership; mail@kalkbreite.net
+  notes: Vacancy page redirected to the FAQ on 2026-12-17; vacancies go to members, watch the newsletter. Only members
+    can apply (membership at time of application); few flats per year; commission shortlists 3-5, lottery if undecided;
+    WG rooms need no membership; mail@kalkbreite.net
   sources:
   - https://kalkbreite.net/freie-wohnungen/
   - https://www.kalkbreite.net/mitglied-werden
@@ -319,6 +334,7 @@
   sources:
   - https://kraftwerk1.ch/freie-objekte
   - https://kraftwerk1.ch/vermietung
+  verified: '2026-12-17'
 - id: wogeno
   name: WOGENO Zürich (Genossenschaft selbstverwalteter Häuser)
   type: coop
@@ -337,6 +353,7 @@
   sources:
   - https://www.wogeno-zuerich.ch/genossenschaft/freie-wohnungen-und-objekte/
   - https://www.wogeno-zuerich.ch/haeuser/wohnungsvergabe/
+  verified: '2026-12-17'
 - id: zurlinden
   name: Baugenossenschaft Zurlinden
   type: coop
@@ -351,6 +368,8 @@
   sources:
   - https://www.bgzurlinden.ch/freie-mietobjekte
   - https://www.bgzurlinden.ch/aktuelles/loogarten
+  render: true
+  verified: '2026-12-17'
 - id: rotach
   name: Baugenossenschaft Rotach Zürich
   type: coop
@@ -366,6 +385,7 @@
   sources:
   - https://www.rotach.ch/portfolio/vermietung
   - https://www.rotach.ch/index.cfm?Nav=14
+  verified: '2026-12-17'
 - id: hagenbruenneli
   name: Baugenossenschaft Hagenbrünneli (bgh)
   type: coop
@@ -383,6 +403,7 @@
   sources:
   - https://hagenbruenneli.ch/freie-objekte/
   - https://hagenbruenneli.ch/formulare/antrag-fuer-wartelisten/
+  verified: '2026-12-17'
 - id: waidberg
   name: Baugenossenschaft Waidberg
   type: coop
@@ -399,6 +420,8 @@
   sources:
   - https://bg-waidberg.ch/wohnen-und-leben/freie-wohnungen/
   - https://bg-waidberg.ch/services/tipps-und-tricks/
+  render: true
+  verified: '2026-12-17'
 - id: oberstrass
   name: Baugenossenschaft Oberstrass (BGO)
   type: coop
@@ -416,6 +439,7 @@
   sources:
   - https://www.bgoberstrass.ch/vermietung/freie-objekte
   - https://www.bgoberstrass.ch/customer/files/183/Reglement-Vermietung.pdf
+  verified: '2026-12-17'
 - id: freiblick
   name: Baugenossenschaft Freiblick
   type: coop
@@ -433,6 +457,7 @@
   sources:
   - https://www.freiblick.ch/de/portrait/vermietung
   - https://www.freiblick.ch/de/portrait/kennzahlen
+  verified: '2026-12-17'
 - id: sunnige-hof
   name: Siedlungsgenossenschaft Sunnige Hof
   type: coop
@@ -441,19 +466,21 @@
   website: https://sunnigehof.ch/
   projects_url: https://sunnigehof.ch/siedlung/eichacker/
   waitlist: none
-  apply_method: unknown
+  apply_method: emonitor
   notes: Free flats on own website and Homegate; blind applications ignored; share capital by flat size; no vacancy
     URL seen
   sources:
   - https://sunnigehof.ch/
   - https://sunnigehof.ch/genossenschaft/ratgeber/
+  vacancy_url: https://sunnigehof.ch/siedlungen/freie-objekte/
+  portal_only_risk: true
 - id: sonnengarten
   name: Baugenossenschaft Sonnengarten (BGS)
   type: coop
   municipality: Zürich
   flats: 1226
   website: https://bg-sonnengarten.ch/
-  vacancy_url: https://www.bg-sonnengarten.ch/bgs/freie-wohnungen-0
+  vacancy_url: https://bg-sonnengarten.ch/freie-wohnungen
   projects_url: https://www.bg-sonnengarten.ch/siedlungen/riedhof
   waitlist: none
   membership:
@@ -463,6 +490,7 @@
   sources:
   - https://www.bg-sonnengarten.ch/bgs/freie-wohnungen-0
   - https://bg-sonnengarten.ch/
+  verified: '2026-12-17'
 - id: sued-ost
   name: Baugenossenschaft Süd-Ost
   type: coop
@@ -478,6 +506,7 @@
   sources:
   - https://www.sued-ost.ch/siedlungen/freie-wohnungen
   - https://www.sued-ost.ch/tulpenweg/wohnen
+  verified: '2026-12-17'
 - id: vitasana
   name: Vitasana Baugenossenschaft
   type: coop
@@ -492,6 +521,7 @@
   sources:
   - https://www.vitasana.ch/wohnungen/
   - https://www.vitasana.ch/genossenschaft/ueber/portrait/
+  verified: '2026-12-17'
 - id: wiedikon
   name: Baugenossenschaft Wiedikon (BGW)
   type: coop
@@ -556,6 +586,7 @@
   sources:
   - https://bg-luegisland.ch/downloads/
   - https://bg-luegisland.ch/uber-uns/
+  verified: '2026-12-17'
 - id: brunnenhof
   name: Baugenossenschaft Brunnenhof Zürich (BBZ)
   type: coop
@@ -570,6 +601,8 @@
   sources:
   - https://www.bgbrunnenhof.ch/siedlungen/
   - https://www.bgbrunnenhof.ch/dienstleistungen/ratgeber/
+  vacancy_url: https://www.bgbrunnenhof.ch/vermietung
+  portal_only_risk: true
 - id: heimelig
   name: Baugenossenschaft Heimelig
   type: coop
@@ -597,6 +630,8 @@
   sources:
   - https://www.graphika.ch/copy-of-leitbild
   - https://www.graphika.ch/siedlungen-1
+  render: true
+  verified: '2026-12-17'
 - id: gewo
   name: Wohnbaugenossenschaft Gewo Züri Ost
   type: coop
@@ -612,6 +647,7 @@
   sources:
   - https://www.gewo.ch/Freie-Objekte.htm
   - https://www.gewo.ch/Siedlungen.htm
+  verified: '2026-12-17'
 - id: gewobag
   name: GEWOBAG Gewerkschaftliche Wohn- und Baugenossenschaft Zürich
   type: coop
@@ -637,12 +673,13 @@
   waitlist: none
   membership:
     member_priority: true
-  apply_method: online_form
+  apply_method: emonitor
   notes: Online form only, valid 6 months, needs Betreibungsauszug per person; interest list, invitations to viewings;
     Rümlang etappe 2 not open (summer 2027)
   sources:
   - https://www.roentgenhof.ch/wohnen/freie-wohnungen/
   - https://www.roentgenhof.ch/wohnen/wohnungsbewerbung/
+  verified: '2026-12-17'
 - id: bahoge
   name: bahoge Wohnbaugenossenschaft
   type: coop
@@ -660,6 +697,7 @@
   sources:
   - https://bahoge.ch/vermietung/
   - https://bahoge.ch/wp-content/uploads/2025/10/2025.09.27_Vermietungsreglement.pdf
+  verified: '2026-12-17'
 - id: frohheim
   name: Baugenossenschaft Frohheim Zürich (BGF)
   type: coop
@@ -672,6 +710,7 @@
   sources:
   - http://www.bg-frohheim.ch/
   - https://www.bg-frohheim.ch/bruederhofweg/siedlung/
+  vacancy_url: https://bgf.zuerich/freiemietobjekte/
 - id: schoenheim
   name: Baugenossenschaft Schönheim
   type: coop
@@ -687,6 +726,7 @@
   sources:
   - https://schoenheim.ch/freie-wohnungen/
   - https://schoenheim.ch/siedlungen/zuerich/
+  verified: '2026-12-17'
 - id: bgnzwo
   name: Baugenossenschaft für neuzeitliches Wohnen (bgnzwo)
   type: coop
@@ -727,9 +767,11 @@
   projects_url: https://www.bgz2.ch/staubstrasse-31
   waitlist: none
   apply_method: pdf
-  notes: PDF registration form by post/email; empty page = no vacancies; includes some flats outside city
+  notes: 'Inactive: robots.txt disallows the vacancy page (2026-12-17). Check by hand or by newsletter. PDF registration
+    form by post/email; empty page = no vacancies; includes some flats outside city'
   sources:
   - https://www.bgz2.ch/freie-objekte
+  active: false
 - id: woko
   name: WOKO Studentische Wohngenossenschaft
   type: coop
@@ -741,11 +783,13 @@
   membership:
     member_priority: false
   apply_method: online_form
-  notes: Rooms (4000+, counted as rooms) and studios for students/doctoral candidates of Zürich-canton universities
-    only; enrolment proof; also Winterthur/Wädenswil
+  notes: 'Inactive: student rooms only; the vacancy URL redirected to a 404 page on 2026-12-17. Rooms (4000+, counted
+    as rooms) and studios for students/doctoral candidates of Zürich-canton universities only; enrolment proof;
+    also Winterthur/Wädenswil'
   sources:
   - https://www.woko.ch/en/zimmer-in-zuerich
   - https://www.woko.ch/ueber-uns/die-woko
+  active: false
 - id: karthago
   name: Genossenschaft Karthago
   type: coop
@@ -764,6 +808,7 @@
   sources:
   - https://www.karthago.ch/freie-zimmer/
   - https://karthago.ch/wp-content/uploads/2015/11/Infodossier_2013-1.pdf
+  verified: '2026-12-17'
 - id: nena1
   name: Bau- und Wohngenossenschaft NeNa1
   type: coop
@@ -800,3 +845,4 @@
   notes: Basel-based; all listings seen were in Basel, no Zürich holdings found; likely out of scope
   sources:
   - https://www.stiftung-habitat.ch/sh/vermietung/mietangebot-wohnen.html?detail=43ef7d10-5e18-46ff-ac13-4f20abd9253f
+  verified: '2026-12-17'

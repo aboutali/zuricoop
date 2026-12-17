@@ -16,6 +16,8 @@
     zur Förderung von gemeinnützigem Wohn- und Gewerberaum im Betrag von 4 Millionen Franken an die Genossenschaft
     für selbstverwaltetes Wohnen, Gesewo, Winterthur.pdf
   - https://www.ksw.ch/app/uploads/2025/08/personalzimmer-wohnungssuche-websites.pdf
+  vacancy_url: https://www.gesewo.ch/zu-vermieten.html
+  newsletter_url: https://www.gesewo.ch/newsletter-uebersicht.html
 - id: hgw-winterthur
   name: HGW Heimstätten-Genossenschaft Winterthur
   type: coop
@@ -27,6 +29,7 @@
   sources:
   - https://www.fundraiso.com/de/organisations/hgw-heimstatten-genossenschaft-winterthur
   - https://www.ksw.ch/app/uploads/2025/08/personalzimmer-wohnungssuche-websites.pdf
+  vacancy_url: https://www.hgw-wohnen.ch/wohnen/freie-objekte
 - id: gwg-winterthur
   name: GWG Gemeinnützige Wohnbaugenossenschaft Winterthur
   type: coop
@@ -38,6 +41,7 @@
   sources:
   - https://www.ksw.ch/app/uploads/2025/08/personalzimmer-wohnungssuche-websites.pdf
   - https://stadt.winterthur.ch/themen/leben-in-winterthur/alter-gesundheit-und-soziales/alter-und-pensionierung/lebensfragen-im-alter/wohnen-im-alter-was-passt-fuer-mich-23-09-2025/referat-selbststaendiges-wohnen-in-einer-gaiwo-siedlung
+  vacancy_url: https://gwg.ch/wohnungssuche/
 - id: stadt-winterthur-immobilien
   name: Stadt Winterthur Immobilien (städtische Wohnräume)
   type: municipality
@@ -65,10 +69,11 @@
   website: https://domum-wbg.ch
   waitlist: unknown
   apply_method: email
-  notes: Seat Ueberlandstrasse 109, Dübendorf; Siedlung Tagelswangen 49 flats (flat count is that estate only);
-    contact info@domum-wbg.ch.
+  notes: 'Inactive: domum-wbg.ch shows projects in canton Aargau; the Dübendorf link is unconfirmed. Seat Ueberlandstrasse
+    109, Dübendorf; Siedlung Tagelswangen 49 flats (flat count is that estate only); contact info@domum-wbg.ch.'
   sources:
   - https://flatfox.ch/media/ff/2025/09/aobl3ee8dusuw82dnqyw1dyz568yp9qko2cc13bb1m86wqb3nm/factsheet-domum-tagelswangen.pdf
+  active: false
 - id: schaechli-dietikon
   name: Schächli Baugenossenschaft
   type: coop
@@ -81,6 +86,7 @@
   sources:
   - https://realadvisor.ch/en/rent/apartment/14-asylstrasse-8953-dietikon-8DNL-DLWA
   - https://www.homegate.ch/rent/4003246577
+  vacancy_url: https://www.dieschaechli.ch/zu_vermieten.58de.html
 - id: im-michel-schlieren
   name: Baugenossenschaft IM MICHEL
   type: coop

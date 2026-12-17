@@ -15,7 +15,7 @@ The ranking puts known flats per CHF 1,000 first, then size.
 | [Gemeinnützige Baugenossenschaft Röntgenhof Zürich (GBRZ)](https://www.roentgenhof.ch/wohnen/freie-wohnungen/) | Zürich | 1900 | ? | ? | ? | none |
 | [Baugenossenschaft Glattal Zürich (BGZ)](https://www.bg-glattal.ch/vermietung) | Zürich | 1800 | ? | ? | ? | none |
 | [Gemeinnützige Baugenossenschaft Limmattal (GBL)](https://gbl.ch/freie-objekte.php) | Zürich | 1631 | ? | ? | ? | none |
-| [Baugenossenschaft Sonnengarten (BGS)](https://www.bg-sonnengarten.ch/bgs/freie-wohnungen-0) | Zürich | 1226 | ? | ? | ? | none |
+| [Baugenossenschaft Sonnengarten (BGS)](https://bg-sonnengarten.ch/freie-wohnungen) | Zürich | 1226 | ? | ? | ? | none |
 | [bahoge Wohnbaugenossenschaft](https://bahoge.ch/vermietung/) | Zürich | 1017 | ? | ? | ? | none |
 | [Baugenossenschaft Hagenbrünneli (bgh)](https://hagenbruenneli.ch/freie-objekte/) | Zürich | 1000 | ? | ? | ? | members_only |
 | [Baugenossenschaft Halde Zürich (bhz)](https://www.bg-halde.ch/die-bhz) | Zürich | 773 | ? | ? | ? | members_only |
@@ -24,7 +24,7 @@ The ranking puts known flats per CHF 1,000 first, then size.
 | [Baugenossenschaft Oberstrass (BGO)](https://www.bgoberstrass.ch/vermietung/freie-objekte) | Zürich | 400 | ? | ? | ? | none |
 | [ASIG Wohngenossenschaft (ASIG Wohnen)](https://www.asig-wohnen.ch/) | Zürich | ? | ? | ? | ? | members_only |
 | [Baugenossenschaft mehr als wohnen](https://www.mehralswohnen.ch/angebote/angebote) | Zürich | ? | ? | ? | ? | members_only |
-| [Genossenschaft Kalkbreite](https://kalkbreite.net/freie-wohnungen/) | Zürich | ? | ? | ? | ? | members_only |
+| [Genossenschaft Kalkbreite](https://www.kalkbreite.net/) | Zürich | ? | ? | ? | ? | members_only |
 | [Genossenschaft Kraftwerk1](https://kraftwerk1.ch/freie-objekte) | Zürich | ? | ? | ? | ? | none |
 | [Wohnbaugenossenschaft Gewo Züri Ost](https://www.gewo.ch/Freie-Objekte.htm) | Zürich | ? | ? | ? | ? | none |
 | [Baugenossenschaft für neuzeitliches Wohnen (bgnzwo)](https://bgnzwo.ch/de/ueber-uns/) | Zürich | ? | ? | ? | ? | unknown |

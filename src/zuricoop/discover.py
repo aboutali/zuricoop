@@ -58,7 +58,20 @@ WAITLIST_WORDS = ["warteliste", "interessentenliste", "interessenten", "vormerkl
 NO_VACANCY = re.compile(
     r"(keine|zurzeit keine|momentan keine|derzeit keine|aktuell keine)\s+(freien\s+)?"
     r"(wohnungen|objekte|mietobjekte|angebote)", re.I)
-PLZ_ORT = re.compile(r"\b(8\d{3})\s+([A-ZÄÖÜ][\wäöüéè.\- ]{2,30})")
+# "8001 Zürich", "8910 Affoltern am Albis", "8134 Adliswil"; stops before "www." and other words.
+PLZ_ORT = re.compile(r"\b(8\d{3})\s+([A-ZÄÖÜ][\wäöüéè\-]+(?:\s(?:am|an|bei|im|a\.)\s[A-ZÄÖÜ][\wäöüéè\-.]+)?)")
+ORG_WORDS = re.compile(r"genossenschaft|stiftung|wohnbau|wohnen|siedlung", re.I)
+
+
+def name_from_title(title: str) -> str | None:
+    """Pick the organisation name from a page title such as 'Freie Wohnungen | BG Frohes Wohnen'."""
+    generic = {"home", "startseite", "start", "willkommen", "welcome", "aktuelles", "news"}
+    parts = [p.strip() for p in re.split(r"\s[|–—-]\s|\s·\s", title)
+             if p.strip() and p.strip().lower() not in generic]
+    for part in parts:
+        if ORG_WORDS.search(part) and len(part) <= 80:
+            return part
+    return parts[0] if parts and len(parts[0]) <= 80 else None
 
 
 @dataclass
@@ -198,6 +211,10 @@ def inspect_site(fetcher: Fetcher, cand: Candidate) -> dict:
     links = _links(home.text, home.url)
     if title := HTMLParser(home.text).css_first("title"):
         entry["site_title"] = re.sub(r"\s+", " ", title.text()).strip()[:120]
+        looks_like_domain = " " not in cand.name and "." in cand.name
+        if looks_like_domain and (better := name_from_title(entry["site_title"])):
+            entry["name"] = better
+            entry["id"] = slug(better)[:40] or entry["id"]
 
     vacancy, v_score = _best_link(links, VACANCY_WORDS, site_host)
     projects, _ = _best_link(links, PROJECT_WORDS, site_host)

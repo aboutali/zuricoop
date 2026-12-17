@@ -7,18 +7,38 @@ Organisations without a vacancy page get a site inspection that suggests one.
 
 from __future__ import annotations
 
+import json
 import re
 from datetime import date
+from urllib.parse import urlsplit
 
 import yaml
 
 from .config import Settings
-from .discover import NO_VACANCY, PORTALS, VENDORS, Candidate, inspect_site
+from .discover import NO_VACANCY, PORTALS, VACANCY_WORDS, VENDORS, Candidate, inspect_site
 from .http import Fetcher, FetchError
 from .models import Org
 from .textify import html_to_text, json_to_text, pdf_to_text
 
 ROOMS = re.compile(r"\d[½.,]?\d?\s*-?\s*zi(?:mmer|\.)", re.I)
+NOT_FOUND = re.compile(r"404|not-?found|nicht-?gefunden|seite-existiert-nicht", re.I)
+
+
+def _norm(url: str) -> str:
+    parts = urlsplit(url)
+    return parts.netloc.lower().removeprefix("www.") + parts.path.rstrip("/")
+
+
+def redirect_kind(old: str, new: str) -> str | None:
+    """None: same page. 'not_found': lands on an error page. 'moved': elsewhere, no vacancy words.
+    'renamed': new address that still looks like a vacancy page."""
+    if _norm(old) == _norm(new):
+        return None
+    path = urlsplit(new).path.lower() + "#" + urlsplit(new).fragment.lower()
+    if NOT_FOUND.search(path):
+        return "not_found"
+    words = [w.replace(" ", "-") for w in VACANCY_WORDS] + ["frei", "vermiet", "wohnungen", "objekte"]
+    return "renamed" if any(w in path for w in words) else "moved"
 
 
 def _page_text(result, url: str) -> str:
@@ -26,8 +46,6 @@ def _page_text(result, url: str) -> str:
     if "pdf" in ctype or url.lower().endswith(".pdf"):
         return pdf_to_text(result.content)
     if "json" in ctype:
-        import json
-
         try:
             return json_to_text(json.loads(result.content))
         except ValueError:
@@ -62,8 +80,18 @@ def probe_org(fetcher: Fetcher, org: Org) -> dict:
     raw = result.text.lower()
     row["status"] = "ok"
     row["http"] = result.status
-    if result.url.rstrip("/") != org.vacancy_url.rstrip("/"):
+    kind = redirect_kind(org.vacancy_url, result.url)
+    if kind:
         row["final_url"] = result.url
+        row["redirect"] = kind
+        if kind in ("not_found", "moved"):
+            row["status"] = "page moved"
+    if "json" in result.content_type.lower():
+        try:
+            data = json.loads(result.content)
+            row["json_items"] = len(data) if isinstance(data, list) else 1
+        except ValueError:
+            row["status"] = "invalid json"
     row["chars"] = len(text)
     row["room_mentions"] = len(ROOMS.findall(text))
     if NO_VACANCY.search(text):
@@ -94,6 +122,10 @@ def render_markdown(rows: list[dict]) -> str:
              "| id | status | http | chars | rooms | flags | url |", "|---|---|---|---|---|---|---|"]
     for r in rows:
         flags = []
+        if "json_items" in r:
+            flags.append(f"json_items:{r['json_items']}")
+        if r.get("redirect"):
+            flags.append(f"redirect:{r['redirect']}")
         for key in ("currently_empty", "needs_render", "portal_only_risk"):
             if r.get(key):
                 flags.append(key)
@@ -104,6 +136,7 @@ def render_markdown(rows: list[dict]) -> str:
         lines.append(f"| {r['id']} | {r['status']} | {r.get('http', '')} | {r.get('chars', '')} | "
                      f"{r.get('room_mentions', '')} | {' '.join(flags)} {err[:80]} | {url} |")
     ok = sum(1 for r in rows if r["status"] == "ok")
+    # "page moved", "error", "invalid json", "no website" and "no vacancy link found" need manual work.
     sug = sum(1 for r in rows if r["status"] == "suggested")
     lines += ["", f"{len(rows)} organisations: {ok} ok, {sug} with a suggested vacancy page, "
               f"{len(rows) - ok - sug} need manual work."]
@@ -119,7 +152,7 @@ def suggestions_yaml(rows: list[dict]) -> str:
             for key in ("vacancy_url", "projects_url", "newsletter_url"):
                 if r.get(key):
                     fix[key] = r[key]
-        if r.get("final_url"):
+        if r.get("redirect") == "renamed":
             fix["vacancy_url"] = r["final_url"]
         if r.get("needs_render"):
             fix["render"] = True
@@ -131,4 +164,4 @@ def suggestions_yaml(rows: list[dict]) -> str:
 
 
 def default_fetcher(settings: Settings) -> Fetcher:
-    return Fetcher(settings.user_agent, min_host_interval=1.0, timeout=20)
+    return Fetcher(settings.user_agent, min_host_interval=1.0, timeout=30)
