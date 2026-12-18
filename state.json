@@ -1,0 +1,336 @@
+{
+ "meta": {},
+ "sources": {
+  "abendrot:projects": {
+   "text_hash": "a8e78f775b9ebe99",
+   "last_fetch": "2026-12-18T10:43:16+00:00",
+   "last_success": "2026-12-18T10:43:16+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "abz:projects": {
+   "text_hash": "70c193ac5d781b25",
+   "last_fetch": "2026-12-18T10:42:41+00:00",
+   "last_success": "2026-12-18T10:42:42+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "asig:projects": {
+   "text_hash": "49ffc235a49c6c4a",
+   "last_fetch": "2026-12-18T10:42:44+00:00",
+   "last_success": "2026-12-18T10:42:45+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "bahoge:projects": {
+   "text_hash": "667ff336105e550a",
+   "last_fetch": "2026-12-18T10:43:06+00:00",
+   "last_success": "2026-12-18T10:43:08+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "bep:projects": {
+   "last_fetch": "2026-12-18T10:42:45+00:00",
+   "last_error": "fetch: HTTP 404 for https://bep-zuerich.ch/ueber-uns/news/abstimmung-gestaltungsplan-seebahn-hoefe-website-online/",
+   "error_count": 1
+  },
+  "bgl-zuerich:projects": {
+   "text_hash": "66dcac1d0fecf6d9",
+   "etag": "W/\"is23p7o5ws1c19\"",
+   "last_fetch": "2026-12-18T10:43:18+00:00",
+   "last_success": "2026-12-18T10:43:19+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "bgnzwo:projects": {
+   "text_hash": "1e952f5c4cde9c07",
+   "last_fetch": "2026-12-18T10:43:13+00:00",
+   "last_success": "2026-12-18T10:43:14+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "bgsj:projects": {
+   "text_hash": "7f6c17896c188947",
+   "last_fetch": "2026-12-18T10:43:19+00:00",
+   "last_success": "2026-12-18T10:43:20+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "brunnenhof:projects": {
+   "text_hash": "5c55d47d9354fc08",
+   "last_fetch": "2026-12-18T10:43:02+00:00",
+   "last_success": "2026-12-18T10:43:03+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "d-i-f:projects": {
+   "text_hash": "71770ab089db21f7",
+   "last_fetch": "2026-12-18T10:43:34+00:00",
+   "last_success": "2026-12-18T10:43:35+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "domicil:projects": {
+   "text_hash": "55d1b342f7188fbb",
+   "last_fetch": "2026-12-18T10:43:20+00:00",
+   "last_success": "2026-12-18T10:43:21+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "eigengrund:projects": {
+   "text_hash": "14b664a8f8a39054",
+   "last_fetch": "2026-12-18T10:42:46+00:00",
+   "last_success": "2026-12-18T10:42:48+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "fgz:projects": {
+   "text_hash": "b299d6698cd73140",
+   "last_modified": "Fri, 18 Dec 2026 05:24:17 GMT",
+   "last_fetch": "2026-12-18T10:42:42+00:00",
+   "last_success": "2026-12-18T10:42:42+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "freiblick:projects": {
+   "text_hash": "bb61506cc01ea590",
+   "last_fetch": "2026-12-18T10:42:53+00:00",
+   "last_success": "2026-12-18T10:42:54+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "frohheim:projects": {
+   "text_hash": "df2480fc5355979d",
+   "last_fetch": "2026-12-18T10:43:08+00:00",
+   "last_success": "2026-12-18T10:43:11+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "gbl:projects": {
+   "last_fetch": "2026-12-18T10:42:42+00:00",
+   "last_error": "fetch: HTTP 404 for https://www.gbl.ch/bauprojekte/ersatzneubau_langgruet.php",
+   "error_count": 1
+  },
+  "gbmz:projects": {
+   "text_hash": "14dcbc1e860a536d",
+   "last_fetch": "2026-12-18T10:42:43+00:00",
+   "last_success": "2026-12-18T10:42:44+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "gemeinde-horgen-wohnungen:projects": {
+   "text_hash": "14fe8e1a91bc2a54",
+   "last_fetch": "2026-12-18T10:43:16+00:00",
+   "last_success": "2026-12-18T10:43:18+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "gewobag:projects": {
+   "text_hash": "6bcf584624697c8c",
+   "last_fetch": "2026-12-18T10:43:03+00:00",
+   "last_success": "2026-12-18T10:43:04+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "graphika:projects": {
+   "last_fetch": "2026-12-18T10:43:03+00:00",
+   "last_error": "fetch: Playwright is not installed; install the 'render' extra",
+   "error_count": 1
+  },
+  "habitat8000:projects": {
+   "text_hash": "9494653df56933dc",
+   "last_fetch": "2026-12-18T10:43:21+00:00",
+   "last_success": "2026-12-18T10:43:24+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "hagenbruenneli:projects": {
+   "text_hash": "863331b5083f88fd",
+   "last_fetch": "2026-12-18T10:42:49+00:00",
+   "last_success": "2026-12-18T10:42:52+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "halde:projects": {
+   "text_hash": "14ef5eb0b049c3a9",
+   "last_fetch": "2026-12-18T10:42:46+00:00",
+   "last_success": "2026-12-18T10:42:46+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "kleeweid:projects": {
+   "text_hash": "8f6e0f2456a60d7c",
+   "last_modified": "Thu, 17 Dec 2026 09:10:08 GMT",
+   "last_fetch": "2026-12-18T10:43:18+00:00",
+   "last_success": "2026-12-18T10:43:18+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "kraftwerk1:projects": {
+   "text_hash": "89638844b1c42f79",
+   "last_fetch": "2026-12-18T10:42:48+00:00",
+   "last_success": "2026-12-18T10:42:48+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "lbg-hoengg:projects": {
+   "text_hash": "82a6ec58987740df",
+   "last_fetch": "2026-12-18T10:43:14+00:00",
+   "last_success": "2026-12-18T10:43:15+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "lsz:projects": {
+   "last_fetch": "2026-12-18T10:40:21+00:00",
+   "last_error": "fetch: ConnectTimeout for https://www.stadt-zuerich.ch/de/lebenslagen/wohnen/vermietungsprozess.html: timed out",
+   "error_count": 1
+  },
+  "luegisland:projects": {
+   "text_hash": "326c98afd5cd7ef6",
+   "etag": "\"631-1797408827;gz\"",
+   "last_fetch": "2026-12-18T10:43:02+00:00",
+   "last_success": "2026-12-18T10:43:02+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "mbgwaedenswil:projects": {
+   "text_hash": "6d690dfdc405d944",
+   "last_fetch": "2026-12-18T10:43:36+00:00",
+   "last_success": "2026-12-18T10:43:37+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "mbk-kuesnacht:projects": {
+   "text_hash": "5de78603db021490",
+   "last_fetch": "2026-12-18T10:43:24+00:00",
+   "last_success": "2026-12-18T10:43:33+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "nena1:projects": {
+   "last_fetch": "2026-12-18T10:43:15+00:00",
+   "last_error": "fetch: HTTP 404 for https://nena1.ch/locations/mfo-park/",
+   "error_count": 1
+  },
+  "oberstrass:projects": {
+   "text_hash": "db1115e741bc03e2",
+   "last_fetch": "2026-12-18T10:42:52+00:00",
+   "last_success": "2026-12-18T10:42:53+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "pwg:projects": {
+   "text_hash": "0e518d1c639fed5c",
+   "etag": "\"2a10b1be8aa731f6cdb7338de415fcfa-gzip\"",
+   "last_fetch": "2026-12-18T10:42:34+00:00",
+   "last_success": "2026-12-18T10:42:36+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "roentgenhof:projects": {
+   "text_hash": "df3ba731d1b550e1",
+   "last_fetch": "2026-12-18T10:43:04+00:00",
+   "last_success": "2026-12-18T10:43:06+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "rotach:projects": {
+   "text_hash": "70179b44ca2299f8",
+   "last_fetch": "2026-12-18T10:42:48+00:00",
+   "last_success": "2026-12-18T10:42:49+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "saw:projects": {
+   "text_hash": "f911ca9bfaee21a6",
+   "etag": "\"1hxdzn3\"",
+   "last_fetch": "2026-12-18T10:42:38+00:00",
+   "last_success": "2026-12-18T10:42:40+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "schoenheim:projects": {
+   "text_hash": "01c17ab86d17aece",
+   "last_fetch": "2026-12-18T10:43:11+00:00",
+   "last_success": "2026-12-18T10:43:13+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "sew:projects": {
+   "text_hash": "92802825927b23c0",
+   "last_modified": "Fri, 18 Dec 2026 05:16:58 GMT",
+   "last_fetch": "2026-12-18T10:42:36+00:00",
+   "last_success": "2026-12-18T10:42:38+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "sfw:projects": {
+   "text_hash": "ac17014f6ef94cd6",
+   "last_fetch": "2026-12-18T10:42:40+00:00",
+   "last_success": "2026-12-18T10:42:41+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "sonnengarten:projects": {
+   "text_hash": "6bd71be5c93bd60b",
+   "last_fetch": "2026-12-18T10:42:55+00:00",
+   "last_success": "2026-12-18T10:42:57+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "sued-ost:projects": {
+   "text_hash": "cd7ca4847e17d362",
+   "last_fetch": "2026-12-18T10:42:57+00:00",
+   "last_success": "2026-12-18T10:42:58+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "sunnige-hof:projects": {
+   "text_hash": "bd97778150755e42",
+   "last_fetch": "2026-12-18T10:42:54+00:00",
+   "last_success": "2026-12-18T10:42:55+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "turicum:projects": {
+   "text_hash": "ed7490034a9accfb",
+   "last_fetch": "2026-12-18T10:43:00+00:00",
+   "last_success": "2026-12-18T10:43:02+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "vitasana:projects": {
+   "text_hash": "7d6012b3013c2bf9",
+   "last_fetch": "2026-12-18T10:42:58+00:00",
+   "last_success": "2026-12-18T10:43:00+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "wbgholberg:projects": {
+   "text_hash": "10885de6982f0d0a",
+   "last_fetch": "2026-12-18T10:43:24+00:00",
+   "last_success": "2026-12-18T10:43:24+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "wgw-waldheim:projects": {
+   "text_hash": "6e2187ce85685ebc",
+   "last_fetch": "2026-12-18T10:43:35+00:00",
+   "last_success": "2026-12-18T10:43:36+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "wss:projects": {
+   "text_hash": "791d27a4336a463b",
+   "last_fetch": "2026-12-18T10:43:33+00:00",
+   "last_success": "2026-12-18T10:43:34+00:00",
+   "error_count": 0,
+   "page_kind": "unparsed"
+  },
+  "zurlinden:projects": {
+   "last_fetch": "2026-12-18T10:42:48+00:00",
+   "last_error": "fetch: Playwright is not installed; install the 'render' extra",
+   "error_count": 1
+  }
+ }
+}
