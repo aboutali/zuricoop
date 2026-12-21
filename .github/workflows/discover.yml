@@ -1,0 +1,51 @@
+# Weekly or on demand: probe every registry URL and look for organisations missing from the registry.
+# Also runs when a claude/* branch changes the registry, so new entries get a live check.
+name: discover
+on:
+  schedule:
+    - cron: "41 3 * * 1"
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - "registry/**"
+      - "src/zuricoop/discover.py"
+      - "src/zuricoop/probe.py"
+      - ".github/workflows/discover.yml"
+concurrency:
+  group: zuricoop-discover
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --frozen --no-dev
+      - name: Reachability of the city's vacancy page (IPv4 and IPv6)
+        continue-on-error: true
+        run: |
+          url=https://www.stadt-zuerich.ch/de/lebenslagen/wohnen/freie-wohnungen.html
+          for ip in -4 -6; do
+            curl $ip -sS -o /dev/null -m 40 -A "zuricoop/0.1" -w "curl $ip: %{http_code} in %{time_total}s\n" "$url" || true
+          done
+      - name: Probe registry URLs
+        run: |
+          uv run zuricoop probe --out probe-out
+          cat probe-out/probe.md >> "$GITHUB_STEP_SUMMARY"
+          echo "----- suggestions.yaml"
+          cat probe-out/suggestions.yaml
+      - name: Find new organisations
+        run: |
+          uv run zuricoop discover --out probe-out/candidates.yaml
+          echo "----- candidates.yaml"
+          cat probe-out/candidates.yaml
+      - uses: actions/upload-artifact@v4
+        with:
+          name: discovery
+          path: probe-out

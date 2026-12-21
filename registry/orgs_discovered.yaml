@@ -1,0 +1,1109 @@
+# Organisations found by `zuricoop discover` (wbg-zh and wbg-schweiz directories), curated 2026-12-17.
+# Not yet verified by hand. Schema: src/zuricoop/models.py (Org).
+
+- id: alterskollektiv
+  name: Alterskollektiv
+  type: coop
+  municipality: Zürich
+  website: https://www.alterskollektiv.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: alterswohnungen-probstei
+  name: Alterswohnungen Probstei
+  type: coop
+  municipality: Zürich
+  website: https://alterswohnungen-probstei.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=D%C3%BCbendorf
+- id: bagestra
+  name: BAGESTRA Baugenossenschaft der Strassenbahner Zürich
+  type: coop
+  municipality: Zürich
+  website: https://www.bagestra.ch/
+  vacancy_url: https://www.bagestra.ch/objekte/index.php
+  waitlist: unknown
+  apply_method: unknown
+  portal_only_risk: true
+  render: false
+  hot: false
+  notes: currently no vacancies (2026-12-17); links to newhome
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: baugenossenschaft-alpenblick
+  name: Baugenossenschaft Alpenblick
+  type: coop
+  municipality: Zürich
+  website: https://www.baugenossenschaft-alpenblick.ch/
+  vacancy_url: https://www.baugenossenschaft-alpenblick.ch/freiewohnungen
+  waitlist: unknown
+  apply_method: unknown
+  render: true
+  hot: false
+  notes: currently no vacancies (2026-12-17)
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: bgwohnen
+  name: Baugenossenschaft Frohes Wohnen Zürich
+  type: coop
+  municipality: Zürich
+  website: https://www.bgwohnen.ch/
+  vacancy_url: https://www.bgwohnen.ch/freie-wohnungen/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: currently no vacancies (2026-12-17)
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: bg-gisa
+  name: Baugenossenschaft GISA
+  type: coop
+  municipality: Zürich
+  website: https://www.bg-gisa.ch/
+  vacancy_url: https://www.bg-gisa.ch/wohnungen
+  newsletter_url: https://www.bg-gisa.ch/newsletter-abonnieren
+  waitlist: unknown
+  apply_method: unknown
+  portal_only_risk: true
+  render: false
+  hot: false
+  notes: links to homegate
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: bgh-heimet
+  name: Baugenossenschaft Heimet
+  type: coop
+  municipality: Zürich
+  website: https://www.bgh.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: baugig
+  name: Baugenossenschaft im Gut
+  type: coop
+  municipality: Zürich
+  website: https://www.baugig.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: kleeweid
+  name: Baugenossenschaft Kleeweid
+  type: coop
+  municipality: Zürich
+  website: https://www.kleeweid.ch/
+  vacancy_url: https://www.kleeweid.ch/vermietung
+  projects_url: https://www.kleeweid.ch/projekte
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: currently no vacancies (2026-12-17)
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: bgl-zuerich
+  name: Baugenossenschaft Letten
+  type: coop
+  municipality: Zürich
+  website: https://www.bgl-zuerich.ch/
+  vacancy_url: https://www.bgl-zuerich.ch/vermietungen
+  projects_url: https://www.bgl-zuerich.ch/projekte
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: currently no vacancies (2026-12-17)
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: bsz-schoenau
+  name: Baugenossenschaft Schönau Zürich
+  type: coop
+  municipality: Zürich
+  website: https://www.bsz-schoenau.ch/
+  vacancy_url: https://www.bsz-schoenau.ch/vermietung#freie-objekte
+  waitlist: unknown
+  apply_method: unknown
+  render: true
+  hot: false
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: bgsj
+  name: Baugenossenschaft St. Jakob
+  type: coop
+  municipality: Zürich
+  website: https://www.bgsj.ch/
+  projects_url: https://bgsj.ch/projekte/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: vrenelisgaertli
+  name: Baugenossenschaft Vrenelisgärtli
+  type: coop
+  municipality: Zürich
+  website: https://www.vrenelisgaertli.ch/
+  vacancy_url: https://www.vrenelisgaertli.ch/freie-wohnungen/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: waidmatt
+  name: Baugenossenschaft Waidmatt
+  type: coop
+  municipality: Zürich
+  website: https://www.waidmatt.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: bg-werdmuehle
+  name: Baugenossenschaft Werdmühle Zürich
+  type: coop
+  municipality: Zürich
+  website: https://www.bg-werdmuehle.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: bg-zentral
+  name: Baugenossenschaft Zentralstrasse (BGZ)
+  type: coop
+  municipality: Zürich
+  website: https://www.bg-zentral.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: bdz
+  name: BDZ Baugenossenschaft Denzlerstrasse Zürich
+  type: coop
+  municipality: Zürich
+  website: https://www.bdz.ch/
+  vacancy_url: https://bdz.ch/vermietung/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: currently no vacancies (2026-12-17)
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: bgkvz
+  name: BGKVZ Baugenossenschaft des Kaufmännischen Verbandes Zürich
+  type: coop
+  municipality: Zürich
+  website: https://www.bgkvz.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: bsh-zuerich
+  name: BSH Zürich
+  type: coop
+  municipality: Zürich
+  website: https://www.bsh-zuerich.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: domicil
+  name: Domicil
+  type: coop
+  municipality: Zürich
+  website: https://domicilwohnen.ch/
+  vacancy_url: https://domicilwohnen.ch/vermieten/mein-wohnungsangebot
+  projects_url: https://domicilwohnen.ch/domicil/projekte
+  newsletter_url: https://domicilwohnen.ch/domicil/newsletter
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  sources:
+  - https://www.wbg-zh.ch/verband-page/plattform-wohnungssuche/
+  verified: '2026-12-17'
+- id: eba-zuerich
+  name: EBA Zürich
+  type: coop
+  municipality: Zürich
+  website: https://www.eba-zuerich.ch/
+  vacancy_url: https://www.eba-zuerich.ch/vermietung.php
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: ebg-dreispitz
+  name: Eisenbahner Baugenossenschaft Dreispitz
+  type: coop
+  municipality: Zürich
+  website: https://www.ebg-dreispitz.ch/
+  vacancy_url: https://www.ebg-dreispitz.ch/freie-wohnungen/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: gbinvia
+  name: GB Invia
+  type: coop
+  municipality: Zürich
+  website: https://www.gbinvia.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: 'crawler error: ConnectError for http://www.gbinvia.ch/: [Errno -2] Name or service not known'
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: gbz2
+  name: GBZ 2
+  type: coop
+  municipality: Zürich
+  website: https://www.gbz2.ch/
+  vacancy_url: https://gbz2.ch/liegenschaften/vermietung/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: 'links to homegate; check: not the same as bgz2 (Baugenossenschaft Zürich 2)?'
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: gbz7
+  name: GBZ 7
+  type: coop
+  municipality: Zürich
+  website: https://www.gbz7.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: gbriesbach
+  name: Gemeinnützige Baugenossenschaft Riesbach (GB-Riesbach)
+  type: coop
+  municipality: Zürich
+  website: https://www.gbriesbach.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: baufreunde
+  name: Genossenschaft der Baufreunde
+  type: coop
+  municipality: Zürich
+  website: https://www.baufreunde.ch/
+  vacancy_url: https://baufreunde.ch/vermietung/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: dasdreieck
+  name: Genossenschaft Dreieck
+  type: coop
+  municipality: Zürich
+  website: https://www.dasdreieck.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: geho
+  name: Genossenschaft Hofgarten
+  type: coop
+  municipality: Zürich
+  website: https://www.geho.ch/
+  vacancy_url: https://www.geho.ch/vermietung/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: linthescher
+  name: Genossenschaft Linth-Escher
+  type: coop
+  municipality: Zürich
+  website: https://www.linthescher.ch/
+  vacancy_url: https://www.linthescher.ch/vermietung/wohnungen
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: zumkorn
+  name: Genossenschaft zum Korn
+  type: coop
+  municipality: Zürich
+  website: https://www.zumkorn.ch/
+  vacancy_url: https://www.zumkorn.ch/freie-objekte
+  waitlist: unknown
+  apply_method: unknown
+  portal_only_risk: true
+  render: true
+  hot: false
+  notes: links to flatfox
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Birmensdorf
+  verified: '2026-12-17'
+- id: gesundes-wohnen-mcs
+  name: Gesundes Wohnen MCS
+  type: coop
+  municipality: Zürich
+  website: https://www.gesundes-wohnen-mcs.ch/
+  vacancy_url: https://www.gesundes-wohnen-mcs.ch/vermietung.html
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: gewomag
+  name: Gewomag
+  type: coop
+  municipality: Zürich
+  website: https://www.gewomag.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Meilen
+- id: habitat8000
+  name: Habitat 8000
+  type: coop
+  municipality: Zürich
+  website: https://www.habitat8000.ch/
+  vacancy_url: null
+  projects_url: https://www.habitat8000.ch/projekte/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: herzetappe10
+  name: Herzetappe 10
+  type: coop
+  municipality: Zürich
+  website: https://herzetappe10.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: juwo
+  name: Jugendwohnnetz JUWO
+  type: coop
+  municipality: Zürich
+  website: https://www.juwo.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-zh.ch/verband-page/plattform-wohnungssuche/
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: puravida-wohnen
+  name: Pura Vida Wohnen
+  type: coop
+  municipality: Zürich
+  website: https://puravida-wohnen.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: renggergut
+  name: Renggergut
+  type: coop
+  municipality: Zürich
+  website: https://www.renggergut.ch/
+  vacancy_url: https://www.renggergut.ch/wohnen-arbeiten
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: sswz-ethz
+  name: SSWZ
+  type: coop
+  municipality: Zürich
+  website: https://www.sswz.ethz.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: 'crawler error: ConnectError for http://www.sswz.ethz.ch/: [Errno -5] No address associated with hostname'
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: stiftunghadlaub
+  name: Stiftung Alterssiedlung Hadlaub
+  type: foundation
+  municipality: Zürich
+  website: https://www.stiftunghadlaub.ch/
+  vacancy_url: https://www.stiftunghadlaub.ch/mietangebote
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  verified: '2026-12-17'
+- id: st-jakob
+  name: Stiftung St. Jakob
+  type: foundation
+  municipality: Zürich
+  website: https://st-jakob.ch/
+  newsletter_url: https://st-jakob.ch/newsletter
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-zh.ch/mitglieder/mitgliederliste/
+- id: alvhaus
+  name: Studentenhaus ALV Zürich
+  type: coop
+  municipality: Zürich
+  website: https://www.alvhaus.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: trift-horgen
+  name: TRIFT Horgen
+  type: coop
+  municipality: Zürich
+  website: https://www.trift-horgen.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: crawler vacancy URL dropped (low confidence); no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Horgen
+- id: vefz
+  name: VEFZ
+  type: coop
+  municipality: Zürich
+  website: https://www.vefz.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: 'crawler error: robots.txt disallows http://www.vefz.ch/'
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: wsgz
+  name: Wohn- und Siedlungsgenossenschaft Zürich (WSGZ)
+  type: coop
+  municipality: Zürich
+  website: https://www.wsgz.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: dorfkern
+  name: Wohnbaugenossenschaft Dorfkern
+  type: coop
+  municipality: Zürich
+  website: https://www.dorfkern.net/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: wbggrubenacker
+  name: Wohnbaugenossenschaft Grubenacker
+  type: coop
+  municipality: Zürich
+  website: https://www.wbggrubenacker.wordpress.com/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: genossenschaft-rueegg
+  name: Wohnbaugenossenschaft Rüegg
+  type: coop
+  municipality: Zürich
+  website: https://www.genossenschaft-rueegg.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: zbwg
+  name: Zürcher Bau- und Wohngenossenschaft (ZBWG)
+  type: coop
+  municipality: Zürich
+  website: https://www.zbwg.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+- id: bgsihlhalde
+  name: Baugenossenschaft Sihlhalde
+  type: coop
+  municipality: Adliswil
+  website: https://www.bgsihlhalde.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Adliswil
+- id: heimet
+  name: Wohngenossenschaft Heimet Adliswil
+  type: coop
+  municipality: Adliswil
+  website: https://www.heimet.ch/
+  vacancy_url: https://heimet.ch/wpcms/freihe_wohnungen/
+  waitlist: unknown
+  apply_method: unknown
+  render: true
+  hot: false
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Adliswil
+  verified: '2026-12-17'
+- id: milchbuck
+  name: Die Milchbuck Baugenossenschaft
+  type: coop
+  municipality: Birmensdorf
+  website: https://www.milchbuck.ch/
+  vacancy_url: https://www.milchbuck.ch/freie-wohnungen
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: currently no vacancies (2026-12-17)
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Birmensdorf
+  verified: '2026-12-17'
+- id: wohnenplusbuelach
+  name: Genossenschaft für Alterswohnungen Bülach (GAB)
+  type: coop
+  municipality: Bülach
+  website: https://wohnenplusbuelach.ch/
+  vacancy_url: https://wohnenplusbuelach.ch/wohnungen/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=B%C3%BClach
+  verified: '2026-12-17'
+- id: bgdb
+  name: BGDB
+  type: coop
+  municipality: Dietlikon
+  website: https://www.bgdb.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: 'crawler error: HTTP 403 for http://www.bgdb.ch/'
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Dietlikon
+- id: ebgw
+  name: EBGW
+  type: coop
+  municipality: Dübendorf
+  website: https://www.ebgw.ch/
+  vacancy_url: https://www.ebgw.ch/wohnen/freie-mietobjekte
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: currently no vacancies (2026-12-17)
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Winterthur
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=D%C3%BCbendorf
+  verified: '2026-12-17'
+- id: wohnsinn-horgen
+  name: Wohnsinn Horgen
+  type: coop
+  municipality: Horgen
+  website: https://www.wohnsinn-horgen.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Horgen
+- id: bgeb
+  name: Baugenossenschaft Eidg. Beamter
+  type: coop
+  municipality: Kloten
+  website: https://www.bgeb.ch/
+  vacancy_url: https://www.bgeb.ch/wohnungen.html
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Kloten
+  verified: '2026-12-17'
+- id: bgsilu
+  name: SILU Genossenschaftswohnungen Kloten
+  type: coop
+  municipality: Kloten
+  website: https://www.bgsilu.ch/
+  vacancy_url: https://bgsilu.ch/wohnungen/
+  waitlist: unknown
+  apply_method: unknown
+  portal_only_risk: true
+  render: false
+  hot: false
+  notes: links to newhome
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Kloten
+  verified: '2026-12-17'
+- id: wbg-kloten
+  name: WBG Kloten
+  type: coop
+  municipality: Kloten
+  website: https://www.wbg-kloten.ch/
+  vacancy_url: https://wbg-kloten.ch/wohnungen/
+  newsletter_url: https://wbg-kloten.ch/newsletter/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Kloten
+  verified: '2026-12-17'
+- id: wbgholberg
+  name: Wohnbaugenossenschaft Holberg
+  type: coop
+  municipality: Kloten
+  website: https://www.wbgholberg.ch/
+  vacancy_url: https://wbgholberg.ch/freie-wohnungen-1
+  projects_url: https://wbgholberg.ch/projekte
+  waitlist: unknown
+  apply_method: unknown
+  portal_only_risk: true
+  render: false
+  hot: false
+  notes: links to homegate
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Kloten
+  verified: '2026-12-17'
+- id: bgzuerichsee
+  name: Baugenossenschaft Zürichsee
+  type: coop
+  municipality: Küsnacht
+  website: https://www.bgzuerichsee.ch/
+  newsletter_url: https://www.bgzuerichsee.ch/newsletter-tipps
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Z%C3%BCrich
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=K%C3%BCsnacht
+- id: mbk-kuesnacht
+  name: Mieterbaugenossenschaft Küsnacht
+  type: coop
+  municipality: Küsnacht
+  website: https://www.mbk-kuesnacht.ch/
+  projects_url: https://mbk-kuesnacht.ch/mbk-projekte/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=K%C3%BCsnacht
+- id: bgazur
+  name: BG Azur
+  type: coop
+  municipality: Opfikon
+  website: https://www.bgazur.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: 'crawler error: ConnectError for http://www.bgazur.ch/: [Errno -2] Name or service not known'
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Opfikon
+- id: bgzuerileu
+  name: Baugenossenschaft Zürileu
+  type: coop
+  municipality: Regensdorf
+  website: https://www.bgzuerileu.ch/
+  vacancy_url: https://bgzuerileu.ch/wohnungen/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: currently no vacancies (2026-12-17)
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Regensdorf
+  verified: '2026-12-17'
+- id: genossenschaft-gasi
+  name: Genossenschaft GASI
+  type: coop
+  municipality: Schlieren
+  website: https://www.genossenschaft-gasi.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Schlieren
+- id: wss
+  name: WSS Entwicklungsgenossenschaft
+  type: coop
+  municipality: Schlieren
+  website: https://www.wss.ch/
+  projects_url: https://wss.ch/projekte/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Schlieren
+- id: bgsvea
+  name: Baugenossenschaft SVEA
+  type: coop
+  municipality: Thalwil
+  website: https://bgsvea.ch/
+  vacancy_url: https://bgsvea.ch/miet-angebote/
+  waitlist: unknown
+  apply_method: unknown
+  portal_only_risk: true
+  render: false
+  hot: false
+  notes: links to homegate
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Thalwil
+  verified: '2026-12-17'
+- id: gbt-thalwil
+  name: GBT Thalwil
+  type: coop
+  municipality: Thalwil
+  website: https://www.gbt-thalwil.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Thalwil
+- id: baugenossenschaft-uster
+  name: Baugenossenschaft Uster
+  type: coop
+  municipality: Uster
+  website: https://www.baugenossenschaft-uster.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Uster
+- id: wohnen-bzu
+  name: BZU
+  type: coop
+  municipality: Uster
+  website: https://www.wohnen-bzu.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Uster
+- id: zukunftswohnen
+  name: Zukunftswohnen
+  type: coop
+  municipality: Wallisellen
+  website: https://www.zukunftswohnen.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: 'crawler error: HTTP 403 for http://www.zukunftswohnen.ch/'
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Wallisellen
+- id: abw-winterthur
+  name: Allgemeine Baugenossenschaft Winterthur (ABW)
+  type: coop
+  municipality: Winterthur
+  website: https://www.abw-winterthur.ch/
+  vacancy_url: https://abw-winterthur.ch/vermietung/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: currently no vacancies (2026-12-17)
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Winterthur
+  verified: '2026-12-17'
+- id: d-i-f
+  name: DiF
+  type: coop
+  municipality: Winterthur
+  website: https://d-i-f.ch/
+  projects_url: https://d-i-f.ch/bauprojekt/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Winterthur
+- id: gaiwo
+  name: GAIWO Genossenschaft für Alters- und Invalidenwohnungen
+  type: coop
+  municipality: Winterthur
+  website: https://www.gaiwo.ch/
+  vacancy_url: https://www.gaiwo.ch/mietobjekte
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: currently no vacancies (2026-12-17)
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Winterthur
+  verified: '2026-12-17'
+- id: gebw
+  name: GEBW Winterthur
+  type: coop
+  municipality: Winterthur
+  website: https://www.gebw.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Winterthur
+- id: wbg-konkordia
+  name: Genossenschaft Konkordia
+  type: coop
+  municipality: Winterthur
+  website: https://www.wbg-konkordia.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Winterthur
+- id: zusammenhalt
+  name: Genossenschaft Zusammenhalt
+  type: coop
+  municipality: Winterthur
+  website: https://www.zusammenhalt.ch/
+  vacancy_url: https://zusammenhalt.ch/wohnen/keine-freien-wohnungen/
+  newsletter_url: https://zusammenhalt.ch/medien-newsletter/
+  waitlist: unknown
+  apply_method: unknown
+  render: true
+  hot: false
+  notes: currently no vacancies (2026-12-17)
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Winterthur
+  verified: '2026-12-17'
+- id: swowi
+  name: SWOWI Studentischer Wohnraum Winterthur und Wädenswil
+  type: coop
+  municipality: Winterthur
+  website: https://swowi.org/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Winterthur
+- id: terra-wohnen
+  name: Terra Schweiz
+  type: coop
+  municipality: Winterthur
+  website: https://terra-wohnen.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Winterthur
+- id: wgw-waldheim
+  name: Wohnbau-Genossenschaft Waldheim Winterthur
+  type: coop
+  municipality: Winterthur
+  website: https://www.wgw-waldheim.ch/
+  projects_url: https://www.wgw-waldheim.ch/siedlungen
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Winterthur
+- id: wbg-sonnenberg
+  name: Wohnbaugenossenschaft Sonnenberg
+  type: coop
+  municipality: Winterthur
+  website: https://www.wbg-sonnenberg.ch/
+  vacancy_url: https://www.wbg-sonnenberg.ch/zur-zeit-ist-keine-wohnung-frei/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: currently no vacancies (2026-12-17)
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Winterthur
+  verified: '2026-12-17'
+- id: wbg-etzberg
+  name: Wohnbaugenossenschaft WBG-Etzberg
+  type: coop
+  municipality: Winterthur
+  website: https://www.wbg-etzberg.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: crawler vacancy URL dropped (PDF); no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Winterthur
+- id: mbgwaedenswil
+  name: Mieterbaugenossenschaft Wädenswil
+  type: coop
+  municipality: Wädenswil
+  website: https://www.mbgwaedenswil.ch/
+  vacancy_url: https://www.mbgwaedenswil.ch/vermietung
+  projects_url: https://www.mbgwaedenswil.ch/liegenschaften/aktuelle-bauprojekte
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: currently no vacancies (2026-12-17)
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=W%C3%A4denswil
+  verified: '2026-12-17'
+- id: sunneheim
+  name: Siedlungsgenossenschaft Sunneheim
+  type: coop
+  municipality: Wädenswil
+  website: https://www.sunneheim.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=W%C3%A4denswil
+- id: nbz-zollikon
+  name: Neue Baugenossenschaft Zollikon (NBZ)
+  type: coop
+  municipality: Zollikon
+  website: https://www.nbz-zollikon.ch/
+  waitlist: unknown
+  apply_method: unknown
+  render: false
+  hot: false
+  notes: no vacancy page found
+  sources:
+  - https://www.wbg-schweiz.ch/information/wohnbaugenossenschaften_schweiz/mitglieder/genossenschaften?q=Zollikon

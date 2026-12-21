@@ -1,0 +1,5 @@
+[{"title":{"rendered":"Wohnung &amp; Garten"},"link":"https://example.ch/wohnung/1",
+  "acf":{"rooms":"3.5","rent":1500},
+  "excerpt":{"rendered":"<p>Helle Wohnung</p>"},
+  "content":{"rendered":"<p>Beschreibung <a href=\"/x\">x</a></p>"}},
+ {"title":{"rendered":"Zweite"},"link":"https://example.ch/wohnung/2"}]

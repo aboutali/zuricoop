@@ -1,0 +1,73 @@
+# Reusable job: run one lane, keep state on the "data" branch, optionally build the dashboard.
+# The caller deploys the dashboard: a job here that asks for pages/id-token permissions
+# would make every caller without those permissions fail at startup.
+name: lane
+on:
+  workflow_call:
+    inputs:
+      lane:
+        type: string
+        required: true
+      poll_telegram:
+        type: boolean
+        default: false
+      build_site:
+        type: boolean
+        default: false
+    outputs:
+      pages_enabled:
+        description: "'true' when GitHub Pages is enabled and the dashboard artifact was uploaded"
+        value: ${{ jobs.run.outputs.pages_enabled }}
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    outputs:
+      pages_enabled: ${{ steps.pages.outputs.enabled }}
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      IMAP_HOST: ${{ secrets.IMAP_HOST }}
+      IMAP_USER: ${{ secrets.IMAP_USER }}
+      IMAP_PASSWORD: ${{ secrets.IMAP_PASSWORD }}
+      ZURICOOP_PROFILE: ${{ secrets.ZURICOOP_PROFILE }}
+      ZURICOOP_PRIVATE_DIR: ${{ github.workspace }}/.private
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --frozen --no-dev
+      - run: scripts/data-branch.sh pull
+      # Button presses (skip / apply) are personal: they stay in the Actions cache, never on the data branch.
+      - uses: actions/cache/restore@v4
+        with:
+          path: .private
+          key: private-${{ github.run_id }}
+          restore-keys: private-
+      - run: mkdir -p .private
+      - if: inputs.poll_telegram
+        run: uv run zuricoop telegram-poll
+      - run: uv run zuricoop run --lane ${{ inputs.lane }}
+      - if: inputs.build_site
+        run: |
+          uv run zuricoop health >> "$GITHUB_STEP_SUMMARY"
+          uv run zuricoop site --out site-build
+      - run: scripts/data-branch.sh push ${{ inputs.lane }}
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .private
+          key: private-${{ github.run_id }}
+      # Deploying fails while Pages is off, so check first and skip the upload then.
+      - id: pages
+        if: inputs.build_site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "enabled=$(gh api "repos/$GITHUB_REPOSITORY" --jq .has_pages)" >> "$GITHUB_OUTPUT"
+      - if: steps.pages.outputs.enabled == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site-build

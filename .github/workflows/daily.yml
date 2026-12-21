@@ -1,0 +1,33 @@
+# Daily: new-build project pages, health report, dashboard on GitHub Pages.
+name: daily
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+concurrency:
+  group: zuricoop-data
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  daily:
+    uses: ./.github/workflows/lane.yml
+    with:
+      lane: daily
+      build_site: true
+    secrets: inherit
+
+  # Runs only once Pages is set to "GitHub Actions" (Settings → Pages); skipped until then.
+  pages:
+    needs: daily
+    if: needs.daily.outputs.pages_enabled == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>zuricoop – non-profit flats in the Zürich region</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<style>
+  :root { --bg:#fafaf7; --fg:#1d1d1b; --muted:#6b6b66; --line:#e3e2dc; --accent:#0a6e4f; --warn:#a35200; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151514; --fg:#ecebe6; --muted:#a09f98; --line:#2e2e2b; --accent:#4cc59a; --warn:#f0a35a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--fg); }
+  header { padding:20px 24px 8px; }
+  h1 { font-size:20px; margin:0 0 4px; }
+  .sub { color:var(--muted); font-size:13px; }
+  nav { display:flex; gap:4px; padding:0 24px; border-bottom:1px solid var(--line); }
+  nav button { background:none; border:0; border-bottom:2px solid transparent; padding:10px 12px; color:var(--muted); font:inherit; cursor:pointer; }
+  nav button[aria-selected=true] { color:var(--fg); border-bottom-color:var(--accent); }
+  section { padding:16px 24px 40px; }
+  .filters { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:end; margin-bottom:14px; }
+  .filters label { display:flex; flex-direction:column; font-size:12px; color:var(--muted); gap:3px; }
+  .filters input, .filters select { font:inherit; padding:5px 8px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--fg); min-width:90px; }
+  .filters .check { flex-direction:row; align-items:center; gap:6px; color:var(--fg); font-size:14px; }
+  .filters .check input { min-width:0; padding:0; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-size:12px; color:var(--muted); font-weight:600; cursor:pointer; user-select:none; white-space:nowrap; }
+  td.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  tr.gone td { color:var(--muted); text-decoration:line-through; }
+  a { color:var(--accent); }
+  .tag { display:inline-block; font-size:11px; padding:1px 6px; border-radius:10px; border:1px solid var(--line); color:var(--muted); margin-right:4px; }
+  .tag.warn { color:var(--warn); border-color:var(--warn); }
+  .notes { color:var(--muted); font-size:12px; }
+  #map { height:70vh; border:1px solid var(--line); border-radius:8px; }
+  .count { color:var(--muted); font-size:13px; margin-bottom:8px; }
+  .empty { color:var(--muted); padding:20px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>zuricoop</h1>
+  <div class="sub">Vacant flats published by cooperatives, foundations and the city in the Zürich region. Data straight from each organisation's own website. <span id="generated"></span></div>
+</header>
+<nav role="tablist">
+  <button role="tab" aria-selected="true" data-tab="listings">Listings</button>
+  <button role="tab" aria-selected="false" data-tab="map">Map</button>
+  <button role="tab" aria-selected="false" data-tab="projects">New builds</button>
+  <button role="tab" aria-selected="false" data-tab="orgs">Coverage</button>
+</nav>
+
+<section id="tab-listings">
+  <div class="filters">
+    <label>Search<input id="f-q" type="search" placeholder="address, organisation"></label>
+    <label>Max gross rent<input id="f-rent" type="number" min="0" step="100" placeholder="CHF"></label>
+    <label>Min rooms<input id="f-rmin" type="number" min="1" step="0.5"></label>
+    <label>Max rooms<input id="f-rmax" type="number" min="1" step="0.5"></label>
+    <label>Municipality<select id="f-muni"><option value="">all</option></select></label>
+    <label>Organisation type<select id="f-type"><option value="">all</option><option>coop</option><option>foundation</option><option>city</option><option>municipality</option></select></label>
+    <label class="check"><input id="f-flat" type="checkbox" checked> flats only</label>
+    <label class="check"><input id="f-nosub" type="checkbox" checked> hide subsidised</label>
+    <label class="check"><input id="f-gone" type="checkbox"> show gone</label>
+  </div>
+  <div class="count" id="l-count"></div>
+  <table>
+    <thead><tr>
+      <th data-sort="first_seen">Seen</th><th data-sort="org_name">Organisation</th><th data-sort="address">Address</th>
+      <th data-sort="rooms">Rooms</th><th data-sort="area_m2">m²</th><th data-sort="rent_gross">Gross rent</th>
+      <th data-sort="deadline">Deadline</th><th>Details</th>
+    </tr></thead>
+    <tbody id="l-body"></tbody>
+  </table>
+</section>
+
+<section id="tab-map" hidden><div id="map"></div></section>
+
+<section id="tab-projects" hidden>
+  <table>
+    <thead><tr><th>Organisation</th><th>Project</th><th>Flats</th><th>Letting</th><th>Move-in</th><th>Status</th></tr></thead>
+    <tbody id="p-body"></tbody>
+  </table>
+</section>
+
+<section id="tab-orgs" hidden>
+  <div class="count" id="o-count"></div>
+  <table>
+    <thead><tr><th>Organisation</th><th>Type</th><th>Municipality</th><th>Status</th><th>Open</th><th>Last success</th><th>Waitlist</th></tr></thead>
+    <tbody id="o-body"></tbody>
+  </table>
+</section>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const chf = v => v ? "CHF " + Math.round(v).toLocaleString("de-CH") : "";
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : null;
+let DATA = {listings:[], projects:[], orgs:[]}, sortKey = "first_seen", sortDir = -1, map, layer;
+
+function filtered() {
+  const q = document.getElementById("f-q").value.toLowerCase();
+  const rent = +document.getElementById("f-rent").value || null;
+  const rmin = +document.getElementById("f-rmin").value || null;
+  const rmax = +document.getElementById("f-rmax").value || null;
+  const muni = document.getElementById("f-muni").value;
+  const type = document.getElementById("f-type").value;
+  const flat = document.getElementById("f-flat").checked;
+  const nosub = document.getElementById("f-nosub").checked;
+  const gone = document.getElementById("f-gone").checked;
+  return DATA.listings.filter(l =>
+    (gone || l.status !== "gone") &&
+    (!flat || l.category === "flat") &&
+    (!nosub || l.subsidy !== "subventioniert") &&
+    (!rent || !l.rent_gross || l.rent_gross <= rent) &&
+    (!rmin || !l.rooms || l.rooms >= rmin) &&
+    (!rmax || !l.rooms || l.rooms <= rmax) &&
+    (!muni || l.municipality === muni) &&
+    (!type || l.org_type === type) &&
+    (!q || [l.org_name, l.address, l.title, l.municipality, l.notes].join(" ").toLowerCase().includes(q))
+  ).sort((a, b) => {
+    const x = a[sortKey], y = b[sortKey];
+    if (x == null) return 1; if (y == null) return -1;
+    return (x > y ? 1 : x < y ? -1 : 0) * sortDir;
+  });
+}
+
+function renderListings() {
+  const rows = filtered();
+  document.getElementById("l-count").textContent = `${rows.length} listings`;
+  document.getElementById("l-body").innerHTML = rows.length ? rows.map(l => {
+    const link = safeUrl(l.apply_url) || safeUrl(l.source_url);
+    const tags = [];
+    if (l.subsidy && l.subsidy !== "unknown") tags.push(`<span class="tag">${esc(l.subsidy)}</span>`);
+    if (l.lottery) tags.push(`<span class="tag">lottery</span>`);
+    if (l.members_only) tags.push(`<span class="tag warn">members only</span>`);
+    if (l.category !== "flat") tags.push(`<span class="tag">${esc(l.category)}</span>`);
+    return `<tr class="${l.status === "gone" ? "gone" : ""}">
+      <td class="num">${esc((l.first_seen || "").slice(0, 10))}</td>
+      <td>${esc(l.org_name)}</td>
+      <td>${esc(l.address || l.title || "")}${l.municipality ? `<div class="notes">${esc(l.municipality)}</div>` : ""}</td>
+      <td class="num">${l.rooms ?? ""}</td>
+      <td class="num">${l.area_m2 ?? ""}</td>
+      <td class="num">${chf(l.rent_gross) || (l.rent_net ? chf(l.rent_net) + " net" : "")}</td>
+      <td class="num">${esc(l.deadline || "")}</td>
+      <td>${tags.join("")}${link ? `<a href="${esc(link)}" target="_blank" rel="noopener">open</a>` : ""}
+        ${l.notes ? `<div class="notes">${esc(l.notes)}</div>` : ""}</td>
+    </tr>`;
+  }).join("") : `<tr><td colspan="8" class="empty">No listings match.</td></tr>`;
+  renderMap(rows);
+}
+
+function renderMap(rows) {
+  if (!map || !window.L) return;
+  layer.clearLayers();
+  rows.filter(l => l.lat && l.lon).forEach(l => {
+    const link = safeUrl(l.apply_url) || safeUrl(l.source_url);
+    L.circleMarker([l.lat, l.lon], {radius: 7, weight: 1, color: "#0a6e4f", fillOpacity: .7})
+      .bindPopup(`<b>${esc(l.org_name)}</b><br>${esc(l.address || "")}<br>${l.rooms ?? "?"} rooms · ${chf(l.rent_gross)}${link ? `<br><a href="${esc(link)}" target="_blank" rel="noopener">open</a>` : ""}`)
+      .addTo(layer);
+  });
+}
+
+function renderProjects() {
+  const rows = DATA.projects.filter(p => p.status_flag !== "gone");
+  document.getElementById("p-body").innerHTML = rows.length ? rows.map(p => {
+    const link = safeUrl(p.source_url);
+    return `<tr><td>${esc(p.org_name)}</td>
+      <td>${link ? `<a href="${esc(link)}" target="_blank" rel="noopener">${esc(p.name)}</a>` : esc(p.name)}${p.address ? `<div class="notes">${esc(p.address)}</div>` : ""}</td>
+      <td class="num">${p.flats ?? ""}</td><td>${esc(p.letting_start || "")}</td><td>${esc(p.move_in || "")}</td>
+      <td>${esc(p.status || "")}${p.notes ? `<div class="notes">${esc(p.notes)}</div>` : ""}</td></tr>`;
+  }).join("") : `<tr><td colspan="6" class="empty">No projects yet.</td></tr>`;
+}
+
+function renderOrgs() {
+  const ok = DATA.orgs.filter(o => o.status === "ok").length;
+  document.getElementById("o-count").textContent = `${DATA.orgs.length} organisations, ${ok} checked successfully`;
+  document.getElementById("o-body").innerHTML = DATA.orgs.map(o => {
+    const link = safeUrl(o.vacancy_url);
+    return `<tr><td>${link ? `<a href="${esc(link)}" target="_blank" rel="noopener">${esc(o.name)}</a>` : esc(o.name)}</td>
+      <td>${esc(o.type)}</td><td>${esc(o.municipality)}</td>
+      <td>${esc(o.status)}${o.portal_only_risk ? ' <span class="tag warn">portal only</span>' : ""}</td>
+      <td class="num">${o.open_listings}</td><td class="num">${esc((o.last_success || "").slice(0, 16).replace("T", " "))}</td>
+      <td>${esc(o.waitlist || "")}</td></tr>`;
+  }).join("");
+}
+
+document.querySelectorAll("nav button").forEach(btn => btn.addEventListener("click", () => {
+  document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b === btn));
+  document.querySelectorAll("section").forEach(s => s.hidden = s.id !== "tab-" + btn.dataset.tab);
+  if (btn.dataset.tab === "map" && !map && window.L) {
+    map = L.map("map").setView([47.38, 8.54], 11);
+    L.tileLayer("https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.pixelkarte-grau/default/current/3857/{z}/{x}/{y}.jpeg",
+      {maxZoom: 19, attribution: "© swisstopo"}).addTo(map);
+    layer = L.layerGroup().addTo(map);
+    renderMap(filtered());
+  }
+}));
+document.querySelectorAll("th[data-sort]").forEach(th => th.addEventListener("click", () => {
+  const key = th.dataset.sort;
+  sortDir = sortKey === key ? -sortDir : 1; sortKey = key; renderListings();
+}));
+document.querySelectorAll(".filters input, .filters select").forEach(el => el.addEventListener("input", renderListings));
+
+fetch("data.json").then(r => r.json()).then(d => {
+  DATA = d;
+  document.getElementById("generated").textContent = "Updated " + d.generated.slice(0, 16).replace("T", " ") + " UTC.";
+  const munis = [...new Set(d.listings.map(l => l.municipality).filter(Boolean))].sort();
+  document.getElementById("f-muni").innerHTML += munis.map(m => `<option>${esc(m)}</option>`).join("");
+  renderListings(); renderProjects(); renderOrgs();
+});
+</script>
+</body>
+</html>

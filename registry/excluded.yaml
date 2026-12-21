@@ -1,0 +1,20 @@
+# Hosts that `zuricoop discover` must not propose again: not non-profit housing providers,
+# outside the canton, or duplicates of an existing entry under another domain.
+- {host: hev-zuerich.ch, reason: homeowners' association}
+- {host: roesslistaefa.ch, reason: cultural venue}
+- {host: sewop.ch, reason: network of self-managed projects, no own flats seen}
+- {host: homelab.ch, reason: architecture firm}
+- {host: aoz.ch, reason: refugee agency}
+- {host: caritas-regio.ch, reason: charity}
+- {host: archezuerich.ch, reason: social service}
+- {host: zkb.ch, reason: bank}
+- {host: mobility.ch, reason: carsharing}
+- {host: zh.ch, reason: canton website}
+- {host: ernstschweizer.ch, reason: building supplier}
+- {host: ewz.ch, reason: utility}
+- {host: logis.ch, reason: Logis Suisse, canton Aargau}
+- {host: eepurl.com, reason: newsletter service}
+- {host: ponteprojektfonds.ch, reason: project fund}
+- {host: wbg.tocco.ch, reason: software vendor}
+- {host: wohnsch.ch, reason: care homes}
+- {host: wohnenzuerich.ch, reason: same as hagenbruenneli}
