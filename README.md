@@ -49,7 +49,7 @@ Lanes set the rhythm:
    | `IMAP_USER` | mailbox address (optional) |
    | `IMAP_PASSWORD` | app password (optional) |
 
-6. Set Settings → Pages → Source to "GitHub Actions".
+6. Set Settings → Pages → Source to "GitHub Actions". Until then `daily` skips the dashboard deploy.
 7. Run the workflow `normal` once by hand (Actions → normal → Run workflow). It creates the `data` branch.
 
 Without `ANTHROPIC_API_KEY` the bot still runs. It then reports changed pages without parsing them.

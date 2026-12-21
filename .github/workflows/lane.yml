@@ -1,4 +1,6 @@
-# Reusable job: run one lane, keep state on the "data" branch, optionally publish the dashboard.
+# Reusable job: run one lane, keep state on the "data" branch, optionally build the dashboard.
+# The caller deploys the dashboard: a job here that asks for pages/id-token permissions
+# would make every caller without those permissions fail at startup.
 name: lane
 on:
   workflow_call:
@@ -12,11 +14,17 @@ on:
       build_site:
         type: boolean
         default: false
+    outputs:
+      pages_enabled:
+        description: "'true' when GitHub Pages is enabled and the dashboard artifact was uploaded"
+        value: ${{ jobs.run.outputs.pages_enabled }}
 
 jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    outputs:
+      pages_enabled: ${{ steps.pages.outputs.enabled }}
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -53,21 +61,13 @@ jobs:
         with:
           path: .private
           key: private-${{ github.run_id }}
-      - if: inputs.build_site
+      # Deploying fails while Pages is off, so check first and skip the upload then.
+      - id: pages
+        if: inputs.build_site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "enabled=$(gh api "repos/$GITHUB_REPOSITORY" --jq .has_pages)" >> "$GITHUB_OUTPUT"
+      - if: steps.pages.outputs.enabled == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: site-build
-
-  pages:
-    if: inputs.build_site
-    needs: run
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - id: deploy
-        uses: actions/deploy-pages@v4
